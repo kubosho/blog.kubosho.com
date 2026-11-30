@@ -58,7 +58,7 @@
     "@astrojs/react": "7.1.9",
     "@astrojs/sitemap": "3.7.6",
     "@dotenvx/dotenvx": "2.38.2",
-    "@kubosho/configs": "6.6.3",
+    "@kubosho/configs": "6.6.4",
     "@playwright/test": "1.65.1",
     "@storybook/addon-docs": "10.6.9",
     "@storybook/addon-onboarding": "10.6.9",
