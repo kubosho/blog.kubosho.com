@@ -1,3 +1,13 @@
+## [11.19.138](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.137...v11.19.138) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @rollup/rollup-linux-x64-gnu to v4.68.9 ([#3298](https://github.com/kubosho/blog.kubosho.com/issues/3298)) ([636929f](https://github.com/kubosho/blog.kubosho.com/commit/636929fe1096adca96bc7f1b734dbae38ba33cf8))
+
+### 📚 Some changes
+
+* **deps:** update dependency @o2project/design-system to v1.5.123 ([#3299](https://github.com/kubosho/blog.kubosho.com/issues/3299)) ([04ff77e](https://github.com/kubosho/blog.kubosho.com/commit/04ff77e78c8d6fae756c33c3910f5338753081d5))
+
 ## [11.19.137](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.136...v11.19.137) (2026-12-01)
 
 ### 🐛 Bug Fixes
