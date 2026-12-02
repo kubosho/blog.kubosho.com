@@ -1,6 +1,6 @@
 {
   "name": "@kubosho/blog",
-  "version": "11.19.139",
+  "version": "11.19.140",
   "license": "MIT",
   "private": true,
   "packageManager": "pnpm@12.23.0",
