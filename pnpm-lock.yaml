@@ -279,8 +279,8 @@ importers:
         specifier: 5.20261127.1
         version: 5.20261127.1
       '@o2project/design-system':
-        specifier: 1.5.127
-        version: 1.5.127
+        specifier: 1.5.130
+        version: 1.5.130
       '@sentry/browser':
         specifier: 10.78.0
         version: 10.78.0
@@ -1733,8 +1733,8 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
-  '@o2project/design-system@1.5.127':
-    resolution: {integrity: sha512-utQcIDGe5XYkI4gSU3HWLJurnH8cjPYdya5LPbDofC8As1AIkKpbZNc9387Y8Aa+pxN2WNIRVczY41+/P9LgzA==}
+  '@o2project/design-system@1.5.130':
+    resolution: {integrity: sha512-EJPhXV+XyZd9LN81oltpGc+5y3vtjErgEQ4WXQUT3PERIfly/22d+kBq0jx8e3j/H5eeN8ztE8XW6wXnOpE14w==}
 
   '@octokit/auth-token@6.0.0':
     resolution: {integrity: sha512-P4YJBPdPSpWTQ1NU4XYdvHvXJJDxM6YwpS0FZHRgP7YFkdVxsWcpWGy/NVqlAA7PcPCnMacXlRm1y2PFZRWL/w==}
@@ -8387,7 +8387,7 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.3
 
-  '@o2project/design-system@1.5.127':
+  '@o2project/design-system@1.5.130':
     dependencies:
       tailwindcss: 4.3.5
 
