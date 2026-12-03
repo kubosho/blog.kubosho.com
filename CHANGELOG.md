@@ -1,3 +1,9 @@
+## [11.19.142](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.141...v11.19.142) (2026-12-03)
+
+### 📚 Some changes
+
+* **deps:** update dependency postgres to v3.4.10 ([#3314](https://github.com/kubosho/blog.kubosho.com/issues/3314)) ([109c0ea](https://github.com/kubosho/blog.kubosho.com/commit/109c0ea7e8ed44aea1d8c645d974caf0460a611d))
+
 ## [11.19.141](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.140...v11.19.141) (2026-12-02)
 
 ### 📚 Some changes
