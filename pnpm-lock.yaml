@@ -298,7 +298,7 @@ importers:
         version: 1.11.23
       drizzle-orm:
         specifier: 0.45.4
-        version: 0.45.4(@cloudflare/workers-types@5.20261127.1)(@opentelemetry/api@1.9.1)(postgres@3.4.9)
+        version: 0.45.4(@cloudflare/workers-types@5.20261127.1)(@opentelemetry/api@1.9.1)(postgres@3.4.10)
       escape-html:
         specifier: 1.0.3
         version: 1.0.3
@@ -306,8 +306,8 @@ importers:
         specifier: 10.4.0
         version: 10.4.0
       postgres:
-        specifier: 3.4.9
-        version: 3.4.9
+        specifier: 3.4.10
+        version: 3.4.10
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -5677,8 +5677,8 @@ packages:
     resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
     engines: {node: ^10 || ^12 || >=14}
 
-  postgres@3.4.9:
-    resolution: {integrity: sha512-GD3qdB0x1z9xgFI6cdRD6xu2Sp2WCOEoe3mtnyB5Ee0XrrL5Pe+e4CCnJrRMnL1zYtRDZmQQVbvOttLnKDLnaw==}
+  postgres@3.4.10:
+    resolution: {integrity: sha512-BqCyGqTstLoPKOVRaSRpMfxqyLo7vT0Emnj2w+qUBXoMotWHHj9Vau7+7zYkqaY6OgNAJHGxo59OrcUnOqqJnQ==}
     engines: {node: '>=12'}
 
   prelude-ls@1.2.1:
@@ -10286,11 +10286,11 @@ snapshots:
 
   dotenv@16.3.1: {}
 
-  drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261127.1)(@opentelemetry/api@1.9.1)(postgres@3.4.9):
+  drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261127.1)(@opentelemetry/api@1.9.1)(postgres@3.4.10):
     optionalDependencies:
       '@cloudflare/workers-types': 5.20261127.1
       '@opentelemetry/api': 1.9.1
-      postgres: 3.4.9
+      postgres: 3.4.10
 
   dset@3.1.4: {}
 
@@ -12510,7 +12510,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.4
 
-  postgres@3.4.9: {}
+  postgres@3.4.10: {}
 
   prelude-ls@1.2.1: {}
 
