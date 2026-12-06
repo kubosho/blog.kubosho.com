@@ -1,3 +1,16 @@
+## [11.19.145](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.144...v11.19.145) (2026-12-06)
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @rollup/rollup-linux-x64-gnu to v4.69.3 ([d5e162b](https://github.com/kubosho/blog.kubosho.com/commit/d5e162b401c287c0f235d7eac0194ffbb0e85bac))
+
+### 📚 Some changes
+
+* **deps:** update actions/setup-node action to v7.2.0 ([ff18e3b](https://github.com/kubosho/blog.kubosho.com/commit/ff18e3b2b03b82d987f5a4a8bc5a218a2c97c462))
+* **deps:** update dependency @cloudflare/workers-types to v5.20261201.1 ([7dcfaf5](https://github.com/kubosho/blog.kubosho.com/commit/7dcfaf582d24019705f395cfa38046b294a75b61))
+* **deps:** update node.js to v26.14.0 ([da4e29f](https://github.com/kubosho/blog.kubosho.com/commit/da4e29f7b2432142006b6929d719083fa47eeb05))
+* **deps:** update pnpm to v12.26.0 ([bfbe594](https://github.com/kubosho/blog.kubosho.com/commit/bfbe594ffb65a073d81fcd5591e02aa1068bfd79))
+
 ## [11.19.144](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.143...v11.19.144) (2026-12-04)
 
 ### 📚 Some changes
