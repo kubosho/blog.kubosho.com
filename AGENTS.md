@@ -4,13 +4,13 @@
 
 This project uses pnpm workspaces.
 
-- `app/constants/`: Site metadata and URLs.
-- `app/public/`: Static assets served as-is.
-- `app/src/pages/`: Route files and layouts (`.astro`).
-- `app/src/components/`: UI components (Astro/React).
-- `app/src/features/`: Feature modules (e.g., likes, feed, locales).
-- `app/src/utils/`: Utilities and runtime helpers.
-- `app/tools/`: Dev scripts
+- `apps/blog/constants/`: Site metadata and URLs.
+- `apps/blog/public/`: Static assets served as-is.
+- `apps/blog/src/pages/`: Route files and layouts (`.astro`).
+- `apps/blog/src/components/`: UI components (Astro/React).
+- `apps/blog/src/features/`: Feature modules (e.g., likes, feed, locales).
+- `apps/blog/src/utils/`: Utilities and runtime helpers.
+- `apps/blog/tools/`: Dev scripts
 - `articles/`: Content collections and entries. DO NOT EDIT.
 
 ## Build, Test, and Development

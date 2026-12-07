@@ -1,5 +1,5 @@
 packages:
-  - app
+  - apps/*
 
 allowBuilds:
   esbuild: false

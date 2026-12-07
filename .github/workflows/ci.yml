@@ -150,7 +150,7 @@ jobs:
       - name: Get installed Playwright version
         id: playwright-version
         run: echo "version=$(node -p "require('@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
-        working-directory: app
+        working-directory: apps/blog
 
       - name: Cache Playwright browsers
         id: playwright-cache
@@ -162,16 +162,16 @@ jobs:
       - name: Install Playwright browsers
         if: steps.playwright-cache.outputs.cache-hit != 'true'
         run: pnpm exec playwright install --with-deps chromium
-        working-directory: app
+        working-directory: apps/blog
 
       - name: Install Playwright system dependencies
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: pnpm exec playwright install-deps chromium
-        working-directory: app
+        working-directory: apps/blog
 
       - name: Write E2E environment variables
         run: node -e "require('fs').writeFileSync('.dev.vars','DATABASE_URL=\"'+process.env.DATABASE_URL+'\"\n')"
-        working-directory: app
+        working-directory: apps/blog
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DOTENV_PRIVATE_KEY: ${{ secrets.DOTENV_PRIVATE_KEY }}
@@ -185,4 +185,4 @@ jobs:
       - name: Remove E2E environment variables
         if: ${{ always() }}
         run: rm -f .dev.vars
-        working-directory: app
+        working-directory: apps/blog

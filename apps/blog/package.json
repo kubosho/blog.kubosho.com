@@ -16,7 +16,7 @@
     "gen:ogimage": "tsx ./tools/og_image/generateOgImage.ts",
     "gen:types": "astro sync",
     "test": "vitest run",
-    "format": "prettier --ignore-path='../.gitignore' --ignore-path='../.prettierignore' --write .",
+    "format": "prettier --ignore-path='../../.gitignore' --ignore-path='../../.prettierignore' --write .",
     "check:astro": "astro check",
     "check:format": "pnpm run format && git diff --exit-code",
     "check:type": "tsc --noEmit",
