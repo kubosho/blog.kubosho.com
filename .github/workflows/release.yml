@@ -48,8 +48,9 @@ jobs:
       - name: Install modules
         run: pnpm install --frozen-lockfile
 
-      - name: Release script
+      - name: Release the blog
         run: pnpm exec semantic-release
+        working-directory: apps/blog
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
 
