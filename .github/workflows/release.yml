@@ -52,3 +52,11 @@ jobs:
         run: pnpm exec semantic-release
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
+
+      # Runs after the blog release so it starts from the blog's release commit, which semantic-release already
+      # pushed from this checkout.
+      - name: Release the admin app
+        run: pnpm exec semantic-release
+        working-directory: apps/admin
+        env:
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}

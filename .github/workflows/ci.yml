@@ -89,7 +89,9 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Run testing
-        run: pnpm run test
+        run: |
+          pnpm run test
+          pnpm run test:tools
 
   release-dry-run:
     runs-on: ubuntu-latest
@@ -121,6 +123,13 @@ jobs:
         # --no-ci and --branches: without them, semantic-release exits successfully without
         # running verifyConditions/analyzeCommits/generateNotes on a PR build.
         run: pnpm exec semantic-release --dry-run --no-ci --branches "$HEAD_BRANCH"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HEAD_BRANCH: ${{ github.head_ref }}
+
+      - name: Dry-run admin release
+        run: pnpm exec semantic-release --dry-run --no-ci --branches "$HEAD_BRANCH"
+        working-directory: apps/admin
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           HEAD_BRANCH: ${{ github.head_ref }}
