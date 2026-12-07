@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+@import '@o2project/design-system/main.css';
+
+@theme {
+  /* Border Radius */
+  --radius-1: 0.25rem;
+  --radius-2: 0.5rem;
+}
