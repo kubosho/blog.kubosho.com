@@ -40,19 +40,23 @@ export default async function IndexPage(props: Props): Promise<React.JSX.Element
       <main className="mt-(--space-component-6)">
         {session?.user == null && (
           <div className="flex items-center justify-center h-full">
-            <div className="inline-flex flex-col border p-6 rounded-2 border-(--color-neutral-border)">
+            <div className="inline-flex flex-col border p-(--space-component-3) rounded-(--border-radius) border-(--color-neutral-border)">
               {errorMessage ? (
                 <>
-                  <h2 className="font-bold text-xl text-red-600">Authentication Error</h2>
-                  <p className="mt-2">{errorMessage}</p>
+                  <h2 className="font-bold text-(length:--font-size-heading-2) leading-(--line-height-heading-2) text-(--color-red-600)">
+                    Authentication Error
+                  </h2>
+                  <p className="mt-(--space-text-2)">{errorMessage}</p>
                 </>
               ) : (
                 <>
-                  <h2 className="font-bold text-xl">Sign in required</h2>
-                  <p className="mt-2">Sign in to display the image.</p>
+                  <h2 className="font-bold text-(length:--font-size-heading-2) leading-(--line-height-heading-2)">
+                    Sign in required
+                  </h2>
+                  <p className="mt-(--space-text-2)">Sign in to display the image.</p>
                 </>
               )}
-              <SignInButton className="flex justify-end mt-6" />
+              <SignInButton className="flex justify-end mt-(--space-component-3)" />
             </div>
           </div>
         )}

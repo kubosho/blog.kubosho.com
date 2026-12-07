@@ -14,5 +14,9 @@ const STATUS_PRESENTATION: Record<ImageUploadStatus, { label: string; className:
 export function UploadStatusBadge({ status }: Props): React.JSX.Element {
   const { label, className } = STATUS_PRESENTATION[status];
 
-  return <span className={`inline-flex items-center px-2 py-0.5 rounded-1 text-sm ${className}`}>{label}</span>;
+  return (
+    <span className={`inline-flex items-center px-2 py-0.5 rounded-(--border-radius) text-sm ${className}`}>
+      {label}
+    </span>
+  );
 }

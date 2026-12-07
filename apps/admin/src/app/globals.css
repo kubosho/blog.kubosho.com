@@ -3,12 +3,6 @@
 /* Copied from apps/blog/src/styles/variables.css so both apps share the same spacing and type scale. */
 @import './variables.css';
 
-@theme {
-  /* Border Radius */
-  --radius-1: 0.25rem;
-  --radius-2: 0.5rem;
-}
-
 /* The base styles below follow apps/blog/src/styles/main.css. */
 @font-face {
   font-family: 'BIZ UDPGothic Alphabet';

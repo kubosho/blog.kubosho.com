@@ -20,7 +20,7 @@ export function SignInButton({ className }: Props): React.JSX.Element {
   return (
     <form action={handleSignInAction} className={className}>
       <button
-        className="bg-(--color-primary-main) border border-(--color-primary-main) px-4 pt-1 pb-2 rounded-1 text-(--color-monotone-100)"
+        className="px-(--space-component-2) py-(--space-component-1) rounded-(--border-radius) bg-(--color-primary-main) text-(--color-monotone-50)"
         type="submit"
       >
         Sign in
