@@ -2,7 +2,40 @@ packages:
   - apps/*
 
 allowBuilds:
+  '@parcel/watcher': false
+  core-js-pure: false
   esbuild: false
   msw: false
   unrs-resolver: false
   workerd: false
+
+# @kubosho/configs/eslint imports these without declaring them, so pnpm resolved them from the root
+# for every workspace package, mixing the root's TypeScript with apps/admin's.
+packageExtensions:
+  '@kubosho/configs':
+    peerDependencies:
+      '@eslint/js': '*'
+      eslint: '*'
+      eslint-config-prettier: '*'
+      eslint-plugin-import: '*'
+      eslint-plugin-jsx-a11y: '*'
+      eslint-plugin-react: '*'
+      eslint-plugin-simple-import-sort: '*'
+      typescript-eslint: '*'
+    peerDependenciesMeta:
+      '@eslint/js':
+        optional: true
+      eslint:
+        optional: true
+      eslint-config-prettier:
+        optional: true
+      eslint-plugin-import:
+        optional: true
+      eslint-plugin-jsx-a11y:
+        optional: true
+      eslint-plugin-react:
+        optional: true
+      eslint-plugin-simple-import-sort:
+        optional: true
+      typescript-eslint:
+        optional: true
