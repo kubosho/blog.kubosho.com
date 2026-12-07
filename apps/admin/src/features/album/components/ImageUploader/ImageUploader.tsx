@@ -43,7 +43,7 @@ export function ImageUploader({ children }: Props): React.JSX.Element {
       {/* disableClick: ドロップゾーン内にギャラリーを内包するため、クリックでのファイルダイアログ起動を無効化する。投入はトリガーボタンとドロップで行う。 */}
       <FileUpload.Dropzone
         disableClick
-        className="flex min-h-full flex-wrap gap-(--space-component-3) rounded-(--border-radius) border-2 border-transparent transition-colors data-[dragging]:border-(--color-primary-main) data-[dragging]:bg-[color-mix(in_oklch,var(--color-primary-main)_10%,transparent)]"
+        className="flex min-h-full flex-wrap gap-(--space-component-3) rounded-(--border-radius) border-2 border-transparent transition-colors data-[dragging]:border-primary-main data-[dragging]:bg-primary-main/10"
       >
         <div className="shrink-0 flex flex-col gap-(--space-component-2) w-64">
           <ImageUploadButton />

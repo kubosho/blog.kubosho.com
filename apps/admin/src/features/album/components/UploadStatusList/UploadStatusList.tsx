@@ -27,7 +27,7 @@ export function UploadStatusList({ fileStates, onRetry }: Props): React.JSX.Elem
       {fileStates.map((state) => (
         <li
           key={state.id}
-          className="flex items-center gap-(--space-component-1) p-(--space-component-1) rounded-(--border-radius) border border-(--color-neutral-border)"
+          className="flex items-center gap-(--space-component-1) p-(--space-component-1) rounded-(--border-radius) border border-neutral-border"
         >
           <Thumbnail file={state.file} />
           <span className="flex-1 truncate text-sm">{state.file.name}</span>
@@ -36,7 +36,7 @@ export function UploadStatusList({ fileStates, onRetry }: Props): React.JSX.Elem
             <button
               type="button"
               onClick={() => onRetry(state.id, state.file)}
-              className="shrink-0 px-(--space-component-1) py-(--space-text-1) text-sm rounded-(--border-radius) bg-(--color-primary-main) text-(--color-monotone-50)"
+              className="shrink-0 px-(--space-component-1) py-(--space-text-1) text-sm rounded-(--border-radius) bg-primary-main text-monotone-50"
             >
               再試行
             </button>

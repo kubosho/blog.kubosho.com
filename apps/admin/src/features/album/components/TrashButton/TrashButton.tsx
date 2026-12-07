@@ -44,7 +44,7 @@ export function TrashButton({ filename, className }: Props): React.JSX.Element {
   return (
     <button
       type="button"
-      className={`inline-flex items-center justify-center p-(--space-component-1) rounded-(--border-radius) bg-(--color-primary-main) text-(--color-monotone-50) ${className}`}
+      className={`inline-flex items-center justify-center p-(--space-component-1) rounded-(--border-radius) bg-primary-main text-monotone-50 ${className}`}
       onClick={handleDeleteImage}
     >
       <Image src="/images/icons/trash.svg" alt="Trash" width={16} height={16} />

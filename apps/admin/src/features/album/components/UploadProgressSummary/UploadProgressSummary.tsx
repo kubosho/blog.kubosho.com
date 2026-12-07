@@ -16,7 +16,7 @@ export function UploadProgressSummary({ fileStates }: Props): React.JSX.Element 
   const summary = failed > 0 ? `${total}件中${completed}件完了（失敗${failed}件）` : `${total}件中${completed}件完了`;
 
   return (
-    <p aria-live="polite" className="text-sm text-(--color-neutral-subtext)">
+    <p aria-live="polite" className="text-sm text-neutral-subtext">
       {summary}
     </p>
   );

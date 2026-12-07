@@ -1,5 +1,4 @@
-@import 'tailwindcss';
-@import '@o2project/design-system/main.css';
+@import '@o2project/design-system/tailwind.css';
 /* Copied from apps/blog/src/styles/variables.css so both apps share the same spacing and type scale. */
 @import './variables.css';
 
