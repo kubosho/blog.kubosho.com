@@ -63,29 +63,29 @@ export AWS_DEFAULT_REGION="{YOUR_AWS_REGION}"
 開発サーバーを起動します。
 
 ```bash
-npm run dev
+pnpm run dev
 ```
 
 アプリケーションをビルドします。
 
 ```bash
-npm run build
+pnpm run build
 ```
 
 コードをlintします。
 
 ```bash
-npm run lint
+pnpm run lint
 ```
 
 テストを実行します。
 
 ```bash
-npm run test
+pnpm run test
 ```
 
 Storybookを起動します。
 
 ```bash
-npm run storybook
+pnpm run storybook
 ```
