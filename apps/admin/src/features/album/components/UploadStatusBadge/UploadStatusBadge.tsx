@@ -5,7 +5,7 @@ type Props = {
 };
 
 const STATUS_PRESENTATION: Record<ImageUploadStatus, { label: string; className: string }> = {
-  queued: { label: '待機中', className: 'bg-monotone-200 text-neutral-text' },
+  queued: { label: '待機中', className: 'bg-(--color-monotone-200) text-(--color-neutral-text)' },
   uploading: { label: 'アップロード中', className: 'bg-blue-100 text-blue-700' },
   success: { label: '完了', className: 'bg-green-100 text-green-700' },
   error: { label: '失敗', className: 'bg-red-100 text-red-700' },
