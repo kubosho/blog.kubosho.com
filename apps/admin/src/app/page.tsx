@@ -35,9 +35,9 @@ export default async function IndexPage(props: Props): Promise<React.JSX.Element
   }
 
   return (
-    <div className="grid grid-rows-[auto_1fr] h-dvh">
+    <div className="grid grid-rows-[auto_1fr] min-h-dvh p-(--space-component-2)">
       <SiteHeader />
-      <main>
+      <main className="mt-(--space-component-6)">
         {session?.user == null && (
           <div className="flex items-center justify-center h-full">
             <div className="inline-flex flex-col border p-6 rounded-2 border-(--color-neutral-border)">

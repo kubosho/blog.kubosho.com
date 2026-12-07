@@ -2,12 +2,29 @@
   position: sticky;
   top: 0;
   z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--font-size-text);
+  line-height: calc(var(--line-height-text) * 0.7);
 }
 
 .headings {
-  box-sizing: content-box;
-  padding: 8px 16px calc(8px * 0.666) 16px;
-  border-radius: 4px;
-  background: color-mix(in oklch, var(--color-primary-main) 85%, transparent);
-  backdrop-filter: blur(20px);
+  margin: 0;
+  font-size: inherit;
+  font-weight: normal;
+  line-height: inherit;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-text-2);
+  padding: var(--space-component-1);
+  border-radius: var(--border-radius);
+  background-color: rgb(from var(--color-primary-main) r g b / 0.99);
+  text-decoration: none;
+}
+.logo:is(:link, :visited, :active) {
+  color: var(--color-monotone-50);
 }

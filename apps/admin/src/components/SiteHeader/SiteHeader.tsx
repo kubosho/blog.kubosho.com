@@ -10,10 +10,10 @@ export const SiteHeader = async (): Promise<React.JSX.Element> => {
   const session = await auth();
 
   return (
-    <header className={`${styles.header} flex items-center justify-between p-4`}>
-      <h1 className={`${styles.headings} text-2xl`}>
-        <Link href="/" className="inline-flex items-center gap-2 text-(--color-monotone-100)">
-          <Image src="/images/icons/learn.svg" alt="" width={32} height={24} />
+    <header className={styles.header}>
+      <h1 className={styles.headings}>
+        <Link href="/" className={styles.logo}>
+          <Image src="/images/icons/learn.svg" alt="" width={24} height={18} />
           omoikane
         </Link>
       </h1>
