@@ -13,7 +13,7 @@
     "lint:secretlint": "secretlint '**/*'",
     "test": "NODE_OPTIONS=--experimental-vm-modules dotenvx run -- jest",
     "test:coverage": "NODE_OPTIONS=--experimental-vm-modules dotenvx run -- jest --coverage",
-    "storybook": "dotenvx run -- storybook dev -p 45538"
+    "storybook": "STORYBOOK_PROJECT_ROOT=$PWD dotenvx run -- storybook dev -p 45538"
   },
   "dependencies": {
     "@ark-ui/react": "5.40.1",
