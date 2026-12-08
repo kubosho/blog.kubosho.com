@@ -293,8 +293,8 @@ importers:
         specifier: 3.374.0
         version: 3.374.0
       '@aws-sdk/middleware-bucket-endpoint':
-        specifier: 3.972.65
-        version: 3.972.65
+        specifier: 3.972.66
+        version: 3.972.66
       '@aws-sdk/protocol-http':
         specifier: 3.374.0
         version: 3.374.0
@@ -892,8 +892,8 @@ packages:
     engines: {node: '>=14.0.0'}
     deprecated: This package has moved to @smithy/hash-node
 
-  '@aws-sdk/middleware-bucket-endpoint@3.972.65':
-    resolution: {integrity: sha512-A9etj+UTOI43tvZplRRRVxBZHkJAk1FMGJzng5wlgPxN86vga8iw1uAWrbbK1FfNT5jd0GR9uHB4Ib+n7QPeLg==}
+  '@aws-sdk/middleware-bucket-endpoint@3.972.66':
+    resolution: {integrity: sha512-5kzLd4PYxlDrJAKNmfQSF59BC0UUMBGEf6h4JhvQ//G02Y6TTgqNSe70LFqPWgVNLzOON3JzfsXSvEzAwvRBdg==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/middleware-sdk-s3@3.972.93':
@@ -11359,7 +11359,7 @@ snapshots:
       '@smithy/hash-node': 1.1.0
       tslib: 2.9.1
 
-  '@aws-sdk/middleware-bucket-endpoint@3.972.65':
+  '@aws-sdk/middleware-bucket-endpoint@3.972.66':
     dependencies:
       '@aws-sdk/middleware-sdk-s3': 3.972.93
       tslib: 2.9.1
