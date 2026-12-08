@@ -1,3 +1,9 @@
+## [11.19.148](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.147...v11.19.148) (2026-12-08)
+
+### 📚 Some changes
+
+* share the base styles and variables between the blog and admin through a workspace package ([0f60cdd](https://github.com/kubosho/blog.kubosho.com/commit/0f60cddef12d0b11ce600ec87d99427b09e94065))
+
 ## [11.19.147](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.146...v11.19.147) (2026-12-08)
 
 ### 🐛 Bug Fixes
