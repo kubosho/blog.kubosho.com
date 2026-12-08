@@ -1,3 +1,13 @@
+## [11.19.147](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.146...v11.19.147) (2026-12-08)
+
+### 🐛 Bug Fixes
+
+* point wrangler $schema at the package installed in the app ([91fbc6a](https://github.com/kubosho/blog.kubosho.com/commit/91fbc6a17fcb32b5eab09a664f6eb6e65b1d06f7))
+
+### 📚 Some changes
+
+* move the blog app from app to apps/blog ([ebd0e93](https://github.com/kubosho/blog.kubosho.com/commit/ebd0e9361e110ccdef8bc016af9fb6246c4df2ba))
+
 ## [11.19.146](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.145...v11.19.146) (2026-12-08)
 
 ### 📚 Some changes
