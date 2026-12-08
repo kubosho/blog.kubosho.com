@@ -90,8 +90,18 @@ jobs:
 
       - name: Run testing
         run: |
-          pnpm run test
+          pnpm --filter ./apps/blog run test:coverage
           pnpm run test:tools
+
+      - name: Check the coverage paths
+        run: bash tools/codecov/check-lcov-paths.sh apps/blog
+
+      - name: Upload coverage reports to Codecov
+        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        with:
+          files: apps/blog/coverage/lcov.info
+          flags: blog
+          token: ${{ secrets.CODECOV_TOKEN }}
 
   release-dry-run:
     runs-on: ubuntu-latest
@@ -219,8 +229,12 @@ jobs:
       - name: Run tests
         run: pnpm --filter ./apps/admin run test:coverage
 
+      - name: Check the coverage paths
+        run: bash tools/codecov/check-lcov-paths.sh apps/admin
+
       - name: Upload coverage reports to Codecov
         uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
-          directory: apps/admin/coverage
+          files: apps/admin/coverage/lcov.info
+          flags: admin
           token: ${{ secrets.CODECOV_TOKEN }}

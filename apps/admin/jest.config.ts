@@ -5,7 +5,7 @@ const createJestConfig = nextJest({
   dir: './',
 });
 
-const customJestConfig: Config.InitialProjectOptions = {
+const customJestConfig: Config.InitialOptions = {
   clearMocks: true,
   collectCoverageFrom: [
     'src/**/*.{js,jsx,ts,tsx}',
@@ -15,6 +15,7 @@ const customJestConfig: Config.InitialProjectOptions = {
     '!**/node_modules/**',
   ],
   coverageProvider: 'v8',
+  coverageReporters: [['lcov', { projectRoot: '../..' }]],
   // see: https://jestjs.io/docs/next/configuration#extensionstotreatasesm-arraystring
   extensionsToTreatAsEsm: ['.ts', '.tsx'],
 };
