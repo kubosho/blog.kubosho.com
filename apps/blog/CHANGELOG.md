@@ -1,3 +1,15 @@
+## [11.19.149](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.148...v11.19.149) (2026-12-08)
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @rollup/rollup-darwin-arm64 to v4.70.0 ([f0c404c](https://github.com/kubosho/blog.kubosho.com/commit/f0c404cc333fbe3e5e47142da7d4fbc19f0700d7))
+* **deps:** update dependency @rollup/rollup-linux-x64-gnu to v4.70.0 ([0117963](https://github.com/kubosho/blog.kubosho.com/commit/011796392919209576478f3858710bd4a7f9a72b))
+
+### 📚 Some changes
+
+* **deps:** update dependency @cloudflare/workers-types to v5.20261203.1 ([b877677](https://github.com/kubosho/blog.kubosho.com/commit/b877677b326d416e6ffa42df03c0c7d6a45e7a82))
+* **deps:** update dependency valibot to v1.6.0 ([b61a4b1](https://github.com/kubosho/blog.kubosho.com/commit/b61a4b1bbe144c1909f5cc90816c9364fe6a1415))
+
 ## [11.19.148](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.147...v11.19.148) (2026-12-08)
 
 ### 📚 Some changes
