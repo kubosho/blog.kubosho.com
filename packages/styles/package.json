@@ -1,0 +1,13 @@
+{
+  "name": "@kubosho-blog/styles",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint:style": "stylelint '**/*.css'"
+  },
+  "exports": {
+    "./base.css": "./base.css",
+    "./variables.css": "./variables.css"
+  }
+}

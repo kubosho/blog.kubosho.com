@@ -1,25 +1,5 @@
-@font-face {
-  font-family: 'BIZ UDPGothic Alphabet';
-  font-weight: 400;
-  src: local('BIZ UDPGothic');
-  unicode-range: U+00-7f;
-}
-
-@font-face {
-  font-family: 'BIZ UDPGothic Alphabet';
-  font-weight: 700;
-  src: local('BIZ UDPGothic Bold');
-  unicode-range: U+00-7f;
-}
-
 html {
-  background-color: var(--color-neutral-background);
-  color: var(--color-neutral-text);
-  font-family: var(--font-family-gothic);
   font-size: 100%;
-  font-weight: 400;
-  line-break: strict;
-  line-height: var(--line-height-text);
   transition:
     background-color 0.2s ease,
     color 0.2s ease;
@@ -34,8 +14,6 @@ html {
 }
 
 a {
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.15em;
   transition: text-decoration-thickness 0.2s ease;
 }
 a:hover {
@@ -47,20 +25,6 @@ a:hover {
   }
 }
 
-a:is(:link, :visited) {
-  color: var(--color-blue-600);
-}
-a:active {
-  color: var(--color-blue-300);
-}
-@media (prefers-color-scheme: dark) {
-  a:is(:link, :visited) {
-    color: var(--color-blue-400);
-  }
-  a:active {
-    color: var(--color-blue-100);
-  }
-}
 [data-theme='light'] a:is(:link, :visited) {
   color: var(--color-blue-600);
 }
@@ -92,11 +56,6 @@ a:active {
   --color-neutral-text: oklch(0.97 0 0);
   --color-neutral-subtext: oklch(0.75 0 0);
   --color-neutral-border: oklch(0.51 0 0);
-}
-
-:focus-visible {
-  outline: 2px solid var(--color-primary-main);
-  outline-offset: var(--space-text-1);
 }
 
 h1,

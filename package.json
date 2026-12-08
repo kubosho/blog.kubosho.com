@@ -20,7 +20,7 @@
     "check:astro": "pnpm --filter ./apps/blog run check:astro",
     "check:format": "pnpm --filter ./apps/blog run check:format",
     "check:type": "pnpm --filter ./apps/blog run check:type",
-    "lint:style": "pnpm --filter ./apps/blog run lint:style",
+    "lint:style": "pnpm --filter ./apps/blog --filter './packages/*' run lint:style",
     "lint:script": "pnpm --filter ./apps/blog run lint:script",
     "lint:markup": "pnpm --filter ./apps/blog run lint:markup",
     "e2e": "pnpm run build && pnpm --filter ./apps/blog run e2e",
