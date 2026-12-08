@@ -1,5 +1,6 @@
 packages:
   - apps/*
+  - packages/*
 
 allowBuilds:
   '@parcel/watcher': false
@@ -8,6 +9,9 @@ allowBuilds:
   msw: false
   unrs-resolver: false
   workerd: false
+
+minimumReleaseAgeExclude:
+  - '@o2project/design-system@1.5.137'
 
 # @kubosho/configs/eslint imports these without declaring them, so pnpm resolved them from the root
 # for every workspace package, mixing the root's TypeScript with apps/admin's.

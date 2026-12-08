@@ -25,6 +25,7 @@ blob-report/
 test-results/
 playwright/.cache/
 playwright-report/
+.playwright-mcp/
 
 # Storybook
 *storybook.log

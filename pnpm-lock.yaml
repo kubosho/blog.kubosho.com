@@ -307,6 +307,9 @@ importers:
       '@dotenvx/dotenvx':
         specifier: 1.75.1
         version: 1.75.1
+      '@kubosho-blog/styles':
+        specifier: workspace:*
+        version: link:../../packages/styles
       '@tanstack/react-query':
         specifier: 5.108.5
         version: 5.108.5(@types/react@19.3.3)(react@19.3.1)
@@ -339,8 +342,8 @@ importers:
         specifier: 6.6.4
         version: 6.6.4(@eslint/js@9.39.5)(@typescript-eslint/parser@8.57.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(eslint-config-prettier@10.1.9(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint-import-resolver-typescript@4.4.5)(eslint-plugin-import@2.32.0)(eslint-plugin-jsx-a11y@6.10.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint-plugin-react@7.37.5(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint-plugin-simple-import-sort@14.0.0(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(typescript-eslint@8.57.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))
       '@o2project/design-system':
-        specifier: 1.5.132
-        version: 1.5.132
+        specifier: 1.5.137
+        version: 1.5.137
       '@secretlint/secretlint-rule-preset-recommend':
         specifier: 13.1.0
         version: 13.1.0
@@ -470,6 +473,9 @@ importers:
       '@cloudflare/workers-types':
         specifier: 5.20261201.1
         version: 5.20261201.1
+      '@kubosho-blog/styles':
+        specifier: workspace:*
+        version: link:../../packages/styles
       '@o2project/design-system':
         specifier: 1.5.132
         version: 1.5.132
@@ -625,6 +631,8 @@ importers:
       '@rollup/rollup-linux-x64-gnu':
         specifier: 4.69.3
         version: 4.69.3
+
+  packages/styles: {}
 
 packages:
 
@@ -3154,6 +3162,9 @@ packages:
 
   '@o2project/design-system@1.5.132':
     resolution: {integrity: sha512-corWpkhyPn/vPwID0NUPYI3l+buVq5MKbvnrIDneo2Ey6BJ79Y+tUYRzJw+cJ8vNMA3t4sO2e8j4ZC5NlB6mSw==}
+
+  '@o2project/design-system@1.5.137':
+    resolution: {integrity: sha512-O2K76WhNlB3OODvBtMLgFEz7ofQb4jwSh6EkDcT4BZ79uitPKWPQD+Kh8m6O3ClE16BOJhuz5PTnCOl6KBD7zA==}
 
   '@octokit/auth-token@6.0.0':
     resolution: {integrity: sha512-P4YJBPdPSpWTQ1NU4XYdvHvXJJDxM6YwpS0FZHRgP7YFkdVxsWcpWGy/NVqlAA7PcPCnMacXlRm1y2PFZRWL/w==}
@@ -13839,6 +13850,10 @@ snapshots:
       fastq: 1.20.3
 
   '@o2project/design-system@1.5.132':
+    dependencies:
+      tailwindcss: 4.3.5
+
+  '@o2project/design-system@1.5.137':
     dependencies:
       tailwindcss: 4.3.5
 

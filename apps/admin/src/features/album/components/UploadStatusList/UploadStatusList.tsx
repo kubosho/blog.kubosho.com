@@ -18,16 +18,16 @@ function Thumbnail({ file }: { file: File }): React.JSX.Element {
     return () => URL.revokeObjectURL(objectUrl);
   }, [file]);
 
-  return <img src={url ?? undefined} alt="" className="h-10 w-10 shrink-0 rounded-1 object-cover" />;
+  return <img src={url ?? undefined} alt="" className="h-10 w-10 shrink-0 rounded-(--border-radius) object-cover" />;
 }
 
 export function UploadStatusList({ fileStates, onRetry }: Props): React.JSX.Element {
   return (
-    <ul className="flex flex-col gap-2">
+    <ul className="flex flex-col gap-(--space-component-1)">
       {fileStates.map((state) => (
         <li
           key={state.id}
-          className="flex items-center gap-2 px-3 py-2 rounded-2 border border-neutral-border"
+          className="flex items-center gap-(--space-component-1) p-(--space-component-1) rounded-(--border-radius) border border-neutral-border"
         >
           <Thumbnail file={state.file} />
           <span className="flex-1 truncate text-sm">{state.file.name}</span>
@@ -36,7 +36,7 @@ export function UploadStatusList({ fileStates, onRetry }: Props): React.JSX.Elem
             <button
               type="button"
               onClick={() => onRetry(state.id, state.file)}
-              className="shrink-0 px-2 py-0.5 rounded-1 text-sm bg-blue-600 text-monotone-100"
+              className="shrink-0 px-(--space-component-1) py-(--space-text-1) text-sm rounded-(--border-radius) bg-primary-main text-monotone-50"
             >
               再試行
             </button>
