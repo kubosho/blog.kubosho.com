@@ -1,3 +1,20 @@
+## [1.1.0](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.0.2...admin-v1.1.0) (2026-12-08)
+
+### ✨ Features
+
+* give the admin app the blog's colors and typography ([fbf11f5](https://github.com/kubosho/blog.kubosho.com/commit/fbf11f52c820e54f1a2e139af3a6c247ee435422))
+* lay out the admin header and page frame like the blog ([2433989](https://github.com/kubosho/blog.kubosho.com/commit/2433989847abf09e86fcd6710a7fccc48c813222))
+* style the admin buttons and spacing with the blog's tokens ([ffe9ab3](https://github.com/kubosho/blog.kubosho.com/commit/ffe9ab3e6efc60c0f62847455925765f680435df))
+
+### 🐛 Bug Fixes
+
+* apply the design-system colors that the admin classes never generated ([05cc0ee](https://github.com/kubosho/blog.kubosho.com/commit/05cc0ee5a15362696aeac5d7b06d67b16261e4d4))
+
+### 📚 Some changes
+
+* share the base styles and variables between the blog and admin through a workspace package ([0f60cdd](https://github.com/kubosho/blog.kubosho.com/commit/0f60cddef12d0b11ce600ec87d99427b09e94065))
+* use the design-system Tailwind theme in the admin app ([057b4e1](https://github.com/kubosho/blog.kubosho.com/commit/057b4e153c15d90920a9778a2e3b14e261e7ba86))
+
 ## [1.0.2](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.0.1...admin-v1.0.2) (2026-12-08)
 
 ### 📚 Some changes
