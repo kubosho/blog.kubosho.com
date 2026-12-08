@@ -11,6 +11,7 @@ This project uses pnpm workspaces.
 - `apps/blog/src/features/`: Feature modules (e.g., likes, feed, locales).
 - `apps/blog/src/utils/`: Utilities and runtime helpers.
 - `apps/blog/tools/`: Dev scripts
+- `apps/admin/`: Admin app (Next.js), formerly the omoikane repository. See `apps/admin/AGENTS.md` and `apps/admin/README.md`.
 - `articles/`: Content collections and entries. DO NOT EDIT.
 
 ## Build, Test, and Development

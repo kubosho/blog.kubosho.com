@@ -1,6 +1,5 @@
 {
   "name": "@kubosho/blog",
-  "version": "11.19.147",
   "license": "MIT",
   "private": true,
   "packageManager": "pnpm@12.26.0",
@@ -16,6 +15,7 @@
     "gen:ogimage": "pnpm --filter ./apps/blog run gen:ogimage",
     "gen:types": "pnpm --filter ./apps/blog run gen:types",
     "test": "pnpm --filter ./apps/blog run test",
+    "test:tools": "vitest run tools",
     "format": "pnpm --filter ./apps/blog run format",
     "check:astro": "pnpm --filter ./apps/blog run check:astro",
     "check:format": "pnpm --filter ./apps/blog run check:format",
@@ -55,6 +55,7 @@
     "stylelint": "17.16.0",
     "stylelint-config-recommended": "18.0.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0"
+    "typescript-eslint": "8.74.0",
+    "vitest": "4.1.12"
   }
 }
