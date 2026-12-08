@@ -1,3 +1,14 @@
+## [1.1.1](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.0...admin-v1.1.1) (2026-12-08)
+
+### 🐛 Bug Fixes
+
+* **deps:** run TypeScript 7 side by side with the TypeScript 6 API ([653296c](https://github.com/kubosho/blog.kubosho.com/commit/653296c1143382153bddab8ba920c6bd516e255e))
+
+### 📚 Some changes
+
+* **deps:** update aws-sdk-js-v3 monorepo to v3.1185.0 ([a710f49](https://github.com/kubosho/blog.kubosho.com/commit/a710f4945fc8357977c1bbf52d6925090f588e87))
+* **deps:** update terraform aws to v6.75.0 ([47b2f61](https://github.com/kubosho/blog.kubosho.com/commit/47b2f61b72a10229423d6241b47e907a8c9015ba))
+
 ## [1.1.0](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.0.2...admin-v1.1.0) (2026-12-08)
 
 ### ✨ Features
