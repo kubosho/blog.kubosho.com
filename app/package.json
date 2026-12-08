@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@cloudflare/workers-types": "5.20261201.1",
-    "@o2project/design-system": "1.5.131",
+    "@o2project/design-system": "1.5.132",
     "@sentry/browser": "10.78.0",
     "@sentry/cloudflare": "10.78.0",
     "astro": "7.4.13",
