@@ -30,11 +30,9 @@ const revisedDateString = formatYYMDString(revisedAt ?? publishedAt, { year: 'å¹
   <time class="Date PublishedDate" datetime={publishedIsoString}>
     {retrieveTranslation('entry.metadata.published')}: {publishedDateString}
   </time>
-  {
-    revisedDateString !== publishedDateString && (
-      <time class="Date UpdatedDate" datetime={revisedIsoString}>
-        {retrieveTranslation('entry.metadata.updated')}: {revisedDateString}
-      </time>
-    )
-  }
+  {revisedDateString !== publishedDateString && (
+    <time class="Date UpdatedDate" datetime={revisedIsoString}>
+      {retrieveTranslation('entry.metadata.updated')}: {revisedDateString}
+    </time>
+  )}
 </div>

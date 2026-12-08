@@ -63,16 +63,17 @@ import RssIcon from '../assets/rss.svg';
 <footer class="Footer">
   <a class="RssLink" id="rss-link" href={`/${pathList.feed}`}>
     <RssIcon />
-    <span>
-      {retrieveTranslation('navigation.feed')}
-    </span>
+    <span>{retrieveTranslation('navigation.feed')}</span>
   </a>
 
   <div class="Links">
     <a href={`/${pathList.policy}`}>{retrieveTranslation('navigation.policy')}</a>
     <p itemscope itemtype="https://schema.org/Person">
       <small>
-        © <span itemprop="name"><a href={`/${pathList.about}`}>{retrieveTranslation('website.author')}</a></span>
+        ©{' '}
+        <span itemprop="name">
+          <a href={`/${pathList.about}`}>{retrieveTranslation('website.author')}</a>
+        </span>
       </small>
     </p>
   </div>

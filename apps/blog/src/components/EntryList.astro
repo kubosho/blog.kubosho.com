@@ -51,15 +51,13 @@ const { entries } = Astro.props;
 </style>
 
 <ul class="EntryList">
-  {
-    entries.map((entry) => (
-      <li class="EntryItem">
-        <a href={`/${pathList.entries}/${entry.id}`}>{entry.data.title}</a>
-        <time class="PublishedDate" datetime={formatIsoString(entry.data.publishedAt)}>
-          {formatYYMDString(entry.data.publishedAt, { year: '年', month: '月', day: '日' })}
-        </time>
-        <p class="Excerpt">{entry.data.excerpt}</p>
-      </li>
-    ))
-  }
+  {entries.map((entry) => (
+    <li class="EntryItem">
+      <a href={`/${pathList.entries}/${entry.id}`}>{entry.data.title}</a>
+      <time class="PublishedDate" datetime={formatIsoString(entry.data.publishedAt)}>
+        {formatYYMDString(entry.data.publishedAt, { year: '年', month: '月', day: '日' })}
+      </time>
+      <p class="Excerpt">{entry.data.excerpt}</p>
+    </li>
+  ))}
 </ul>
