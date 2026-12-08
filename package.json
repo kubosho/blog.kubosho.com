@@ -51,7 +51,7 @@
     "eslint-plugin-storybook": "11.0.2",
     "markuplint": "5.8.0",
     "prettier": "3.10.2",
-    "prettier-plugin-astro": "0.14.1",
+    "prettier-plugin-astro": "1.1.2",
     "semantic-release": "26.0.1",
     "stylelint": "17.16.0",
     "stylelint-config-recommended": "18.0.0",
