@@ -273,7 +273,7 @@ importers:
         specifier: 8.74.0
         version: 8.74.0(eslint@10.15.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
 
-  app:
+  apps/blog:
     dependencies:
       '@cloudflare/workers-types':
         specifier: 5.20261201.1
