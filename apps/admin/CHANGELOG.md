@@ -1,3 +1,9 @@
+## [1.1.2](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.1...admin-v1.1.2) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **admin:** remove type assertions flagged by typescript-eslint v8.74.0 ([f166522](https://github.com/kubosho/blog.kubosho.com/commit/f1665221374b5c5bbbecacc42514dad78256ca31)), closes [#3340](https://github.com/kubosho/blog.kubosho.com/issues/3340)
+
 ## [1.1.1](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.0...admin-v1.1.1) (2026-12-08)
 
 ### 🐛 Bug Fixes
