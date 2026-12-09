@@ -2,7 +2,7 @@
   "name": "@kubosho/blog",
   "license": "MIT",
   "private": true,
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.27.0",
   "scripts": {
     "preview": "pnpm --filter ./apps/blog run preview",
     "build": "pnpm --filter ./apps/blog run build",
