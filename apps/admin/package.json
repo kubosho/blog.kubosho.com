@@ -24,7 +24,7 @@
     "@aws-sdk/protocol-http": "3.374.0",
     "@aws-sdk/s3-request-presigner": "3.1185.0",
     "@aws-sdk/url-parser": "3.374.0",
-    "@dotenvx/dotenvx": "1.75.1",
+    "@dotenvx/dotenvx": "2.38.2",
     "@kubosho-blog/styles": "workspace:*",
     "@tanstack/react-query": "5.108.5",
     "next": "16.5.0",
