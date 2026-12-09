@@ -70,7 +70,7 @@
     "@types/mdast": "4.0.4",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitest/coverage-v8": "4.1.12",
+    "@vitest/coverage-v8": "5.1.2",
     "fishery": "2.4.0",
     "front-matter": "4.0.2",
     "jsdom": "31.0.1",
@@ -80,7 +80,7 @@
     "storybook": "11.0.2",
     "tsx": "4.23.15",
     "vite": "8.4.1",
-    "vitest": "4.1.12",
+    "vitest": "5.1.2",
     "wrangler": "4.171.0"
   },
   "optionalDependencies": {
