@@ -1,4 +1,4 @@
-import { wrapRequestHandler } from '@sentry/cloudflare';
+import { wrapRequestHandler } from '@sentry/cloudflare/request';
 import { defineMiddleware } from 'astro/middleware';
 import { env as cloudflareEnv } from 'cloudflare:workers';
 
