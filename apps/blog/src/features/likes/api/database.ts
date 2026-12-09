@@ -22,6 +22,8 @@ export function createDatabaseClient(databaseUrl: string | null | undefined): Po
     idle_timeout: 10,
     max: 1,
     prepare: false,
+    // Workers sockets don't expose the server certificate, so a URL with channel_binding=require can never connect.
+    ...(isCloudflareWorkersRuntime ? { channel_binding: 'prefer' as const } : {}),
   });
   const db = drizzle(client);
 

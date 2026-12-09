@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { createDatabaseClient } from './database';
 
@@ -24,5 +24,28 @@ describe('createDatabaseClient', () => {
 
     // Assert
     expect(first).toBe(second);
+  });
+
+  describe('on Cloudflare Workers', () => {
+    afterEach(() => {
+      vi.unstubAllGlobals();
+      vi.resetModules();
+    });
+
+    it('does not require channel binding even if the URL asks for it', async () => {
+      // Arrange
+      vi.stubGlobal('navigator', { userAgent: 'Cloudflare-Workers' });
+      vi.resetModules();
+      const database = await import('./database');
+      const url = 'postgres://user:pass@localhost:5432/db?sslmode=require&channel_binding=require';
+
+      // Act
+      const db = database.createDatabaseClient(url) as ReturnType<typeof database.createDatabaseClient> & {
+        $client: { options: { channel_binding: string } };
+      };
+
+      // Assert
+      expect(db.$client.options.channel_binding).toBe('prefer');
+    });
   });
 });
