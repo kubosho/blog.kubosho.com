@@ -1,3 +1,15 @@
+## [11.19.150](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.149...v11.19.150) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **blog:** import wrapRequestHandler from @sentry/cloudflare/request ([c64c91c](https://github.com/kubosho/blog.kubosho.com/commit/c64c91c9babadc28df19e55110ddb3af8915f907))
+* **likes:** prefer channel binding on Cloudflare Workers ([939d100](https://github.com/kubosho/blog.kubosho.com/commit/939d100a3e78ef3b7f87fe7b6d1800f5b5a1c522))
+
+### 📚 Some changes
+
+* **deps:** update dependency postgres to v4 ([8c20791](https://github.com/kubosho/blog.kubosho.com/commit/8c207914caefb56b0cb53061b4631298ff1c1496))
+* **deps:** update sentry-javascript monorepo to v11 ([3015f37](https://github.com/kubosho/blog.kubosho.com/commit/3015f370cb703923a3cd6b7afa0bbe3a2eebe89a))
+
 ## [11.19.149](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.148...v11.19.149) (2026-12-08)
 
 ### 🐛 Bug Fixes
