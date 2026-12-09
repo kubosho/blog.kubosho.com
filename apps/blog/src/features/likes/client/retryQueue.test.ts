@@ -2,6 +2,21 @@ vi.mock('../../../utils/sentry/browser', () => ({
   captureSentryException: vi.fn(),
 }));
 
+vi.mock('../../../utils/global_object/storage', () => {
+  const mockSessionStorage = {
+    getItem: vi.fn(),
+    setItem: vi.fn(),
+    removeItem: vi.fn(),
+    clear: vi.fn(),
+  };
+
+  return {
+    getDOMStorage: () => ({
+      session: mockSessionStorage,
+    }),
+  };
+});
+
 import { describe, expect, it, vi } from 'vitest';
 
 import type { DOMStorageLike } from '../../../utils/global_object/domStorageLike';
@@ -9,23 +24,6 @@ import { captureSentryException } from '../../../utils/sentry/browser';
 import type { RetryQueueItem } from './constants';
 import { LIKE_SEND_RETRY_QUEUE_KEY } from './constants';
 import { clearRetryQueue, loadRetryQueue, saveToRetryQueue } from './retryQueue';
-
-const setupMocks = (): void => {
-  vi.mock('../../../utils/global_object/storage', () => {
-    const mockSessionStorage = {
-      getItem: vi.fn(),
-      setItem: vi.fn(),
-      removeItem: vi.fn(),
-      clear: vi.fn(),
-    };
-
-    return {
-      getDOMStorage: () => ({
-        session: mockSessionStorage,
-      }),
-    };
-  });
-};
 
 const getMockSessionStorage = async (): Promise<DOMStorageLike> => {
   const { getDOMStorage } = await import('../../../utils/global_object/storage');
@@ -41,7 +39,6 @@ const cleanupTest = (): void => {
 
 const setupTest = async (): Promise<{ mockSessionStorage: DOMStorageLike }> => {
   cleanupTest();
-  setupMocks();
 
   return { mockSessionStorage: await getMockSessionStorage() };
 };
