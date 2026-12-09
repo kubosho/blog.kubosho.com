@@ -69,19 +69,17 @@ const blogDescription = retrieveTranslation('website.description');
 </style>
 
 <header class="Header">
-  {
-    hasHeadings ? (
-      <h1>
-        <a class="Logo" href="/">
-          <Fragment set:html={addWbr(blogTitle)} />
-        </a>
-      </h1>
-    ) : (
+  {hasHeadings ? (
+    <h1>
       <a class="Logo" href="/">
         <Fragment set:html={addWbr(blogTitle)} />
       </a>
-    )
-  }
+    </h1>
+  ) : (
+    <a class="Logo" href="/">
+      <Fragment set:html={addWbr(blogTitle)} />
+    </a>
+  )}
 
   <p class="Description">
     <Fragment set:html={addWbr(blogDescription)} />

@@ -53,12 +53,10 @@ const { tags } = Astro.props;
 <div class="Taxonomy">
   <dl class="Tag">
     <dt>{retrieveTranslation('entry.metadata.tags')}</dt>
-    {
-      tags.map((tag) => (
-        <dd>
-          <a href={`/${pathList.tags}/${tag}`}>{tag}</a>
-        </dd>
-      ))
-    }
+    {tags.map((tag) => (
+      <dd>
+        <a href={`/${pathList.tags}/${tag}`}>{tag}</a>
+      </dd>
+    ))}
   </dl>
 </div>

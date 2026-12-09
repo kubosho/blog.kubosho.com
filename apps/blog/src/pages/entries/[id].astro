@@ -209,33 +209,31 @@ const structuredData = JSON.stringify(
             <PublicationMetadata publishedAt={publishedAt} revisedAt={revisedAt} />
           </div>
           <div class="HeaderActions">
-            <a href={markdownUrl} class="ViewMarkdown">{retrieveTranslation('entry.action.viewMarkdown')}</a>
+            <a href={markdownUrl} class="ViewMarkdown">
+              {retrieveTranslation('entry.action.viewMarkdown')}
+            </a>
           </div>
         </header>
         <div class="Contents">
           <Content />
           <ScrollDepthTracker entryId={id} entryTitle={entryTitle} />
         </div>
-        <footer>
-          {tags.length > 0 && <Taxonomy tags={tags} />}
-        </footer>
+        <footer>{tags.length > 0 && <Taxonomy tags={tags} />}</footer>
         <aside>
           <div class="Actions">
-            {
-              isLikeEnabled && (
-                <LikeButton
-                  server:defer
-                  entryId={id}
-                  entryTitle={entryTitle}
-                  likeLabel={retrieveTranslation('entry.action.like')}
-                >
-                  <div slot="fallback" class="LikeButtonFallback">
-                    <span class="LikeButtonFallbackButton">👏</span>
-                    <span class="LikeButtonFallbackCount" />
-                  </div>
-                </LikeButton>
-              )
-            }
+            {isLikeEnabled && (
+              <LikeButton
+                server:defer
+                entryId={id}
+                entryTitle={entryTitle}
+                likeLabel={retrieveTranslation('entry.action.like')}
+              >
+                <div slot="fallback" class="LikeButtonFallback">
+                  <span class="LikeButtonFallbackButton">👏</span>
+                  <span class="LikeButtonFallbackCount" />
+                </div>
+              </LikeButton>
+            )}
             <div class="Share">
               <Share entryId={id} title={entryTitle} url={url} />
             </div>

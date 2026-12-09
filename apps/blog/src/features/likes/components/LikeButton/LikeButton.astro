@@ -21,7 +21,9 @@ const counts = await getLikeCounts({
   <button type="button" class="button" aria-label={likeLabel}>
     <span class="clap">👏</span>
   </button>
-  <span class="count" aria-live="polite">{counts}</span>
+  <span class="count" aria-live="polite">
+    {counts}
+  </span>
 </like-button>
 
 <style>
