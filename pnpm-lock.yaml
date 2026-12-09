@@ -483,8 +483,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/styles
       '@o2project/design-system':
-        specifier: 1.5.132
-        version: 1.5.132
+        specifier: 1.5.135
+        version: 1.5.135
       '@sentry/browser':
         specifier: 11.23.0
         version: 11.23.0
@@ -3098,8 +3098,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@o2project/design-system@1.5.132':
-    resolution: {integrity: sha512-corWpkhyPn/vPwID0NUPYI3l+buVq5MKbvnrIDneo2Ey6BJ79Y+tUYRzJw+cJ8vNMA3t4sO2e8j4ZC5NlB6mSw==}
+  '@o2project/design-system@1.5.135':
+    resolution: {integrity: sha512-SfkleJV/KXTU2AQOenac7UdMwbXXwXS3B1p+gAmemyEhT60fB5pAcH1nXvB1R7wXrxqewn+wqm7U12gI4HVD/A==}
 
   '@o2project/design-system@1.5.137':
     resolution: {integrity: sha512-O2K76WhNlB3OODvBtMLgFEz7ofQb4jwSh6EkDcT4BZ79uitPKWPQD+Kh8m6O3ClE16BOJhuz5PTnCOl6KBD7zA==}
@@ -13589,7 +13589,7 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.5.0':
     optional: true
 
-  '@o2project/design-system@1.5.132':
+  '@o2project/design-system@1.5.135':
     dependencies:
       tailwindcss: 4.3.5
 
