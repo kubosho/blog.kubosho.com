@@ -1,3 +1,9 @@
+## [11.19.151](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.150...v11.19.151) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **blog:** adapt the test setup to vitest 5 ([81142b6](https://github.com/kubosho/blog.kubosho.com/commit/81142b6cfd5068890fbfa1153153db6aa00f87c4)), closes [#3006](https://github.com/kubosho/blog.kubosho.com/issues/3006)
+
 ## [11.19.150](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.149...v11.19.150) (2026-12-09)
 
 ### 🐛 Bug Fixes
