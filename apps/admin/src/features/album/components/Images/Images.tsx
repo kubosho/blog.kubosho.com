@@ -39,6 +39,8 @@ async function fetchImages(params: {
   };
 }
 
+const initialPageParam: { nextToken: string | null } = { nextToken: null };
+
 const ImagesLoadingAnnouncer = dynamic(
   () => import('../ImagesLoadingAnnouncer').then(({ ImagesLoadingAnnouncer }) => ImagesLoadingAnnouncer),
   { ssr: false },
@@ -59,7 +61,7 @@ export function Images(): React.JSX.Element {
 
       return { nextToken: lastPage.nextToken };
     },
-    initialPageParam: { nextToken: null } as { nextToken: string | null },
+    initialPageParam,
     refetchOnWindowFocus: false,
     staleTime: 60 * 1000,
   });

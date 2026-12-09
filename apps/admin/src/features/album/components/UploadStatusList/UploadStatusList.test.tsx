@@ -10,8 +10,8 @@ import { UploadStatusList } from '.';
 
 // jsdom は URL.createObjectURL を実装しないため、サムネイル用にモックする。
 beforeAll(() => {
-  URL.createObjectURL = jest.fn(() => 'blob:mock') as typeof URL.createObjectURL;
-  URL.revokeObjectURL = jest.fn() as typeof URL.revokeObjectURL;
+  URL.createObjectURL = jest.fn(() => 'blob:mock');
+  URL.revokeObjectURL = jest.fn();
 });
 
 const file = new File(['x'], 'photo.png', { type: 'image/png', lastModified: 1 });
