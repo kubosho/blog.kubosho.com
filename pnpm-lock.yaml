@@ -635,8 +635,8 @@ importers:
         version: 4.171.1(@cloudflare/workers-types@5.20261203.1)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(jsdom@31.0.1)(vitest@5.1.2)
     optionalDependencies:
       '@rollup/rollup-darwin-arm64':
-        specifier: 4.70.0
-        version: 4.70.0
+        specifier: 4.70.1
+        version: 4.70.1
       '@rollup/rollup-linux-x64-gnu':
         specifier: 4.70.0
         version: 4.70.0
@@ -3876,8 +3876,8 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
-  '@rollup/rollup-darwin-arm64@4.70.0':
-    resolution: {integrity: sha512-/8jE9aOrnKICUKETafMILaZAlwUVCrBzjpBQdyAnvc8iqq+u/OEtb4MAOImvbWX6d8sa+DZmXcvCKFdaJC2Fww==}
+  '@rollup/rollup-darwin-arm64@4.70.1':
+    resolution: {integrity: sha512-YzaQyvRzR9WauOxNZjOlaiBqaLGDMT4+6EQAiBrX2bzpGiczB5HRK7cyqHeCMS+IA+GkWYBDYTdT1ouzoXAP+A==}
     cpu: [arm64]
     os: [darwin]
 
@@ -14147,7 +14147,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@rollup/rollup-darwin-arm64@4.70.0':
+  '@rollup/rollup-darwin-arm64@4.70.1':
     optional: true
 
   '@rollup/rollup-linux-x64-gnu@4.70.0':
