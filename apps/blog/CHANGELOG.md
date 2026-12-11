@@ -1,3 +1,9 @@
+## [11.19.155](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.154...v11.19.155) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @rollup/rollup-linux-x64-gnu to v4.70.1 ([#3360](https://github.com/kubosho/blog.kubosho.com/issues/3360)) ([da8111b](https://github.com/kubosho/blog.kubosho.com/commit/da8111b21411c9df74e63165ed2d3ea6ed63f369))
+
 ## [11.19.154](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.153...v11.19.154) (2026-12-11)
 
 ### 🐛 Bug Fixes
