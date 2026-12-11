@@ -1,3 +1,9 @@
+## [11.19.154](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.153...v11.19.154) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @rollup/rollup-darwin-arm64 to v4.70.1 ([#3359](https://github.com/kubosho/blog.kubosho.com/issues/3359)) ([6bfa45a](https://github.com/kubosho/blog.kubosho.com/commit/6bfa45a43e7a543b89fb5876e3150a69857784bc))
+
 ## [11.19.153](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.152...v11.19.153) (2026-12-11)
 
 ### 📚 Some changes
