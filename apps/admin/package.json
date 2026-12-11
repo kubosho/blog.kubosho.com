@@ -26,7 +26,7 @@
     "@aws-sdk/url-parser": "3.374.0",
     "@dotenvx/dotenvx": "1.75.1",
     "@kubosho-blog/styles": "workspace:*",
-    "@tanstack/react-query": "5.108.6",
+    "@tanstack/react-query": "5.108.7",
     "next": "16.5.1",
     "next-auth": "5.0.0-beta.32",
     "react": "19.3.1",
