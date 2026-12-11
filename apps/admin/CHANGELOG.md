@@ -1,3 +1,9 @@
+## [1.1.5](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.4...admin-v1.1.5) (2026-12-11)
+
+### 📚 Some changes
+
+* **deps:** update dependency @tanstack/react-query to v5.108.7 ([#3358](https://github.com/kubosho/blog.kubosho.com/issues/3358)) ([6f62975](https://github.com/kubosho/blog.kubosho.com/commit/6f62975dfd7dcc602c379d37291101386643fcc1))
+
 ## [1.1.4](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.3...admin-v1.1.4) (2026-12-11)
 
 ### 📚 Some changes
