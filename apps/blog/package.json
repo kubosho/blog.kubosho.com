@@ -81,7 +81,7 @@
     "tsx": "4.23.15",
     "vite": "8.4.2",
     "vitest": "5.1.2",
-    "wrangler": "4.171.1"
+    "wrangler": "4.172.1"
   },
   "optionalDependencies": {
     "@rollup/rollup-darwin-arm64": "4.70.1",
