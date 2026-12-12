@@ -28,7 +28,7 @@
     "storybook": "storybook dev -p 6006"
   },
   "dependencies": {
-    "@cloudflare/workers-types": "5.20261203.1",
+    "@cloudflare/workers-types": "5.20261207.1",
     "@kubosho-blog/styles": "workspace:*",
     "@o2project/design-system": "1.5.137",
     "@sentry/browser": "11.24.0",
