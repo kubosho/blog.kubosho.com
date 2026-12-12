@@ -197,8 +197,8 @@ importers:
         specifier: 6.6.4
         version: 6.6.4(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2)))(@typescript-eslint/parser@8.75.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.0.2))(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2)))(eslint-import-resolver-typescript@4.4.6)(eslint-plugin-import@2.32.0)(eslint-plugin-jsx-a11y@6.10.2(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2)))(eslint-plugin-react@7.37.5(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2)))(eslint-plugin-simple-import-sort@14.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2)))(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(typescript-eslint@8.75.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.0.2))
       '@markuplint/astro-parser':
-        specifier: 5.8.0
-        version: 5.8.0(supports-color@10.2.2)
+        specifier: 5.9.0
+        version: 5.9.0(supports-color@10.2.2)
       '@semantic-release/changelog':
         specifier: 7.0.0
         version: 7.0.0(semantic-release@26.0.2(supports-color@10.2.2))
@@ -255,7 +255,7 @@ importers:
         version: 11.0.3(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.0.2)
       markuplint:
         specifier: 5.9.0
-        version: 5.9.0(@markuplint/astro-parser@5.8.0(supports-color@10.2.2))(supports-color@10.2.2)
+        version: 5.9.0(@markuplint/astro-parser@5.9.0(supports-color@10.2.2))(supports-color@10.2.2)
       prettier:
         specifier: 3.10.2
         version: 3.10.2
@@ -2873,8 +2873,8 @@ packages:
       typescript-eslint:
         optional: true
 
-  '@markuplint/astro-parser@5.8.0':
-    resolution: {integrity: sha512-ImLBI5U1Iix3uP8tP0NI5QfYrX1U5UltV9KG/AYf8JMNEc34HJhnfYzp2QDfBMndhE3M1sV9zYWX6AoZFqwg3w==}
+  '@markuplint/astro-parser@5.9.0':
+    resolution: {integrity: sha512-4T4Cqkq9ks/X2AkO9SqI6AKaXBGrLB44Gsz8xHUzuZDZR59mETZy0OESmnedSqNmaBFFRHYihUYE2/Pe0Rmj8Q==}
     engines: {node: '>=24'}
 
   '@markuplint/cli-utils@5.3.0':
@@ -2918,16 +2918,8 @@ packages:
     resolution: {integrity: sha512-WsDUOLir2HWRcCWONl0/xCRCFBJSaTXFL9cUGNnz1uDnfPz2L/JjdipGsxoxyxaa4TiTR6S0diD/BSk3nn7fjQ==}
     engines: {node: '>=24'}
 
-  '@markuplint/ml-spec@5.8.0':
-    resolution: {integrity: sha512-NiN8j2f5b0SBTHcJXau5XTmO+74cgsT84gRdw9P7ZjXsqEBB/KfY3GFSBCspWcWR2fSe0zOTDji3L02g71zv5w==}
-    engines: {node: '>=24'}
-
   '@markuplint/ml-spec@5.9.0':
     resolution: {integrity: sha512-8XLlUDpykMaer3fGPwXR3dwS4+Z1HthUPdxXbMaDQCrVBknSSptx96bKLd/9ebGhLNctKKaqdS8iDTdKXEQAzg==}
-    engines: {node: '>=24'}
-
-  '@markuplint/parser-utils@5.8.0':
-    resolution: {integrity: sha512-SmAalOIguZHd4L/njICLOp4lnEgB0L5Z425g8VjAmlrv/RDI9AvYjZEwJjCXw+DE4FUsooez1Ab6+U+x+Ghlbg==}
     engines: {node: '>=24'}
 
   '@markuplint/parser-utils@5.9.0':
@@ -2942,16 +2934,8 @@ packages:
     resolution: {integrity: sha512-/g5q9OaiDujVNTZ7wCZ5FtIpNjdvQYcpNvHCTBkMfyjDtjiq0cZPtRuZDSN4KXj6XDhKvLFDMEG0OWpjjZD8pA==}
     engines: {node: '>=24'}
 
-  '@markuplint/shared@5.7.0':
-    resolution: {integrity: sha512-VDUwE81jXmgbDHzYtn6AtfaGNq/7GeWM2hqBp06ITeprl2fVJllz55BR/wcvdkJyby5bc4TsmtRIOycrT3ZY4g==}
-    engines: {node: '>=24'}
-
   '@markuplint/shared@5.9.0':
     resolution: {integrity: sha512-c/WypikV5ukE5IyOy8DtfeAV7jDhOU30Yeq3j9i/QMSZe2p+0nb6i1OmbyBGhbMWQoAx//EeY9Kk0zktLZ59uA==}
-    engines: {node: '>=24'}
-
-  '@markuplint/types@5.7.0':
-    resolution: {integrity: sha512-bw2D/AF3Uzkj/oGCIQZR/Qx+K2n0LNwgQFGz2iF7PvBVohA3KkQm3253auPVWw7H4UQ+eUunrEzl2VsPlenZTg==}
     engines: {node: '>=24'}
 
   '@markuplint/types@5.9.0':
@@ -13458,10 +13442,10 @@ snapshots:
       - '@typescript-eslint/parser'
       - eslint-import-resolver-typescript
 
-  '@markuplint/astro-parser@5.8.0(supports-color@10.2.2)':
+  '@markuplint/astro-parser@5.9.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/ml-ast': 5.7.0
-      '@markuplint/parser-utils': 5.8.0(supports-color@10.2.2)
+      '@markuplint/parser-utils': 5.9.0(supports-color@10.2.2)
       astro-eslint-parser: 3.2.0(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
@@ -13548,34 +13532,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/ml-spec@5.8.0(supports-color@10.2.2)':
-    dependencies:
-      '@markuplint/ml-ast': 5.7.0
-      '@markuplint/shared': 5.7.0
-      '@markuplint/types': 5.7.0(supports-color@10.2.2)
-      is-plain-object: 5.1.0
-      type-fest: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
-
   '@markuplint/ml-spec@5.9.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/ml-ast': 5.7.0
       '@markuplint/shared': 5.9.0
       '@markuplint/types': 5.9.0(supports-color@10.2.2)
       is-plain-object: 5.1.0
-      type-fest: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
-
-  '@markuplint/parser-utils@5.8.0(supports-color@10.2.2)':
-    dependencies:
-      '@markuplint/ml-ast': 5.7.0
-      '@markuplint/ml-spec': 5.8.0(supports-color@10.2.2)
-      '@markuplint/shared': 5.7.0
-      '@markuplint/types': 5.7.0(supports-color@10.2.2)
-      debug: 4.4.3(supports-color@10.2.2)
-      espree: 11.2.0
       type-fest: 6.0.3
     transitivePeerDependencies:
       - supports-color
@@ -13623,28 +13585,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/shared@5.7.0':
-    dependencies:
-      html-entities: 2.6.0
-
   '@markuplint/shared@5.9.0':
     dependencies:
       html-entities: 2.6.0
-
-  '@markuplint/types@5.7.0(supports-color@10.2.2)':
-    dependencies:
-      '@markuplint/shared': 5.7.0
-      '@types/css-tree': 3.2.0
-      '@types/debug': 4.1.13
-      bcp-47: 2.1.2
-      css-tree: 3.2.1
-      debug: 4.4.3(supports-color@10.2.2)
-      language-subtag-registry: 0.4.2
-      leven: 4.1.0
-      type-fest: 6.0.3
-      whatwg-mimetype: 5.0.0
-    transitivePeerDependencies:
-      - supports-color
 
   '@markuplint/types@5.9.0(supports-color@10.2.2)':
     dependencies:
@@ -16522,8 +16465,8 @@ snapshots:
   astro-eslint-parser@3.2.0(supports-color@10.2.2):
     dependencies:
       '@astrojs/compiler-rs': 0.5.3
-      '@typescript-eslint/scope-manager': 8.74.0
-      '@typescript-eslint/types': 8.74.0
+      '@typescript-eslint/scope-manager': 8.75.0
+      '@typescript-eslint/types': 8.75.0
       debug: 4.4.3(supports-color@10.2.2)
       eslint-scope: 9.1.2
       eslint-visitor-keys: 5.0.1
@@ -19579,7 +19522,7 @@ snapshots:
 
   marked@15.0.12: {}
 
-  markuplint@5.9.0(@markuplint/astro-parser@5.8.0(supports-color@10.2.2))(supports-color@10.2.2):
+  markuplint@5.9.0(@markuplint/astro-parser@5.9.0(supports-color@10.2.2))(supports-color@10.2.2):
     dependencies:
       '@markuplint/cli-utils': 5.3.0
       '@markuplint/file-resolver': 5.9.0(supports-color@10.2.2)
@@ -19601,7 +19544,7 @@ snapshots:
       strip-ansi: 7.2.0
       type-fest: 6.0.3
     optionalDependencies:
-      '@markuplint/astro-parser': 5.8.0(supports-color@10.2.2)
+      '@markuplint/astro-parser': 5.9.0(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
