@@ -1,3 +1,10 @@
+## [11.19.156](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.155...v11.19.156) (2026-12-12)
+
+### 📚 Some changes
+
+* **deps:** update dependency postgres to v4.3.0 ([7b11818](https://github.com/kubosho/blog.kubosho.com/commit/7b11818cf1ef69555ab880cba392d0d0123a8aab))
+* **deps:** update sentry-javascript monorepo to v11.24.0 ([40cf22a](https://github.com/kubosho/blog.kubosho.com/commit/40cf22ad0a049355671f5ae6aeed4b03a62f392a))
+
 ## [11.19.155](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.154...v11.19.155) (2026-12-11)
 
 ### 🐛 Bug Fixes
