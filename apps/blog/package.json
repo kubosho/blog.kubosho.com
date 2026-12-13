@@ -55,9 +55,9 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/cloudflare": "14.4.10",
+    "@astrojs/cloudflare": "14.4.11",
     "@astrojs/mdx": "8.1.6",
-    "@astrojs/react": "7.1.9",
+    "@astrojs/react": "7.1.10",
     "@astrojs/sitemap": "3.7.7",
     "@dotenvx/dotenvx": "2.38.2",
     "@kubosho/configs": "6.6.4",
