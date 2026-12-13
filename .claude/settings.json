@@ -11,5 +11,13 @@
         ]
       }
     ]
+  },
+  "sandbox": {
+    "excludedCommands": [
+      "pnpm run *",
+      "pnpm test *",
+      "pnpm --filter ./apps/blog run *",
+      "pnpm --filter ./apps/admin run *"
+    ]
   }
 }
