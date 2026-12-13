@@ -1,3 +1,9 @@
+## [11.19.160](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.159...v11.19.160) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **blog:** make light mode background brighter than buttons ([5f85e92](https://github.com/kubosho/blog.kubosho.com/commit/5f85e92264187c7c29684edee01da011adb1659d))
+
 ## [11.19.159](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.158...v11.19.159) (2026-12-13)
 
 ### 🐛 Bug Fixes
