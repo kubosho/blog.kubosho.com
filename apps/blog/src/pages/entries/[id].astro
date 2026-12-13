@@ -78,7 +78,7 @@ const structuredData = JSON.stringify(
     display: inline-flex;
     padding: 0 var(--space-component-2);
     border-radius: calc(var(--border-radius) * 2);
-    background-color: var(--color-neutral-white);
+    background-color: var(--color-monotone-50);
     box-shadow: 0 1px 2px var(--color-monotone-300);
     font-size: var(--font-size-note);
     text-decoration-line: none;
@@ -90,7 +90,7 @@ const structuredData = JSON.stringify(
     }
   }
   :global([data-theme='light']) .ViewMarkdown {
-    background-color: var(--color-neutral-white);
+    background-color: var(--color-monotone-50);
   }
   :global([data-theme='dark']) .ViewMarkdown {
     background-color: var(--color-monotone-800);
@@ -150,7 +150,7 @@ const structuredData = JSON.stringify(
     justify-content: center;
     padding: var(--space-component-2);
     border-radius: 50%;
-    background-color: transparent;
+    background-color: var(--color-monotone-50);
     box-shadow: 0 1px 2px var(--color-monotone-300);
     font-size: 1.5rem;
     line-height: 1;
@@ -161,7 +161,7 @@ const structuredData = JSON.stringify(
     }
   }
   :global([data-theme='light']) .LikeButtonFallbackButton {
-    background-color: transparent;
+    background-color: var(--color-monotone-50);
   }
   :global([data-theme='dark']) .LikeButtonFallbackButton {
     background-color: var(--color-monotone-800);

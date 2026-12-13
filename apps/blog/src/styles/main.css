@@ -38,12 +38,21 @@ a:hover {
   color: var(--color-blue-100);
 }
 
+:root {
+  --color-neutral-background: var(--color-neutral-white);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-neutral-background: oklch(0.28 0 0);
+  }
+}
+
 /* Semantic token overrides for explicit theme */
 [data-theme='light'] {
   --color-primary-main: oklch(0.43 0.119 253);
   --color-primary-accent: oklch(0.83 0.077 144);
   --color-actions-like: oklch(0.67 0.19 25);
-  --color-neutral-background: oklch(0.97 0 0);
+  --color-neutral-background: var(--color-neutral-white);
   --color-neutral-text: oklch(0.21 0 0);
   --color-neutral-subtext: oklch(0.43 0 0);
   --color-neutral-border: oklch(0.59 0 0);
