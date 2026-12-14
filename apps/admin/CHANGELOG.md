@@ -1,3 +1,10 @@
+## [1.1.8](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.7...admin-v1.1.8) (2026-12-14)
+
+### 📚 Some changes
+
+* **deps:** update dependency @ark-ui/react to v5.40.3 ([#3379](https://github.com/kubosho/blog.kubosho.com/issues/3379)) ([db45834](https://github.com/kubosho/blog.kubosho.com/commit/db45834742c3ee60ed2948d17603900fc16bdb9c))
+* **deps:** update dependency @aws-sdk/middleware-bucket-endpoint to v3.972.68 ([#3380](https://github.com/kubosho/blog.kubosho.com/issues/3380)) ([569e680](https://github.com/kubosho/blog.kubosho.com/commit/569e680ba031257f79a0903434bc5fd627e87883))
+
 ## [1.1.7](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.6...admin-v1.1.7) (2026-12-13)
 
 ### 📚 Some changes
