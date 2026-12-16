@@ -345,8 +345,8 @@ importers:
         specifier: 6.6.4
         version: 6.6.4(@eslint/js@9.39.5)(@typescript-eslint/parser@8.75.0(@typescript/typescript6@6.0.2)(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.0.2))(eslint-config-prettier@10.2.0(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint-import-resolver-typescript@4.4.6)(eslint-plugin-import@2.32.0)(eslint-plugin-jsx-a11y@6.10.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint-plugin-react@7.37.5(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint-plugin-simple-import-sort@14.0.0(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(typescript-eslint@8.75.0(@typescript/typescript6@6.0.2)(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.0.2))
       '@o2project/design-system':
-        specifier: 1.5.140
-        version: 1.5.140
+        specifier: 1.5.141
+        version: 1.5.141
       '@secretlint/secretlint-rule-preset-recommend':
         specifier: 13.1.0
         version: 13.1.0
@@ -483,8 +483,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/styles
       '@o2project/design-system':
-        specifier: 1.5.140
-        version: 1.5.140
+        specifier: 1.5.141
+        version: 1.5.141
       '@sentry/browser':
         specifier: 11.24.0
         version: 11.24.0
@@ -3109,8 +3109,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@o2project/design-system@1.5.140':
-    resolution: {integrity: sha512-n5c5GeSQJgHGkSbf196cL+DlE6eBkFhwWDhXxdzKmgsI5zoEbqM30LDggU5EmJhCa31SdvMSguH3BluBm5jKjA==}
+  '@o2project/design-system@1.5.141':
+    resolution: {integrity: sha512-11jx7ljx9XSaXuGAYcovqLFUREZMHpYLSwA+6M3d1dGHpIZu+0Gcp8nN3PwbfQb5ko3woaJnf7BLico0142QJQ==}
 
   '@octokit/auth-token@6.0.0':
     resolution: {integrity: sha512-P4YJBPdPSpWTQ1NU4XYdvHvXJJDxM6YwpS0FZHRgP7YFkdVxsWcpWGy/NVqlAA7PcPCnMacXlRm1y2PFZRWL/w==}
@@ -13742,7 +13742,7 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.5.1':
     optional: true
 
-  '@o2project/design-system@1.5.140':
+  '@o2project/design-system@1.5.141':
     dependencies:
       tailwindcss: 4.3.5
 
