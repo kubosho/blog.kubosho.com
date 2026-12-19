@@ -1,3 +1,9 @@
+## [11.19.166](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.165...v11.19.166) (2026-12-19)
+
+### 📚 Some changes
+
+* **deps:** update sentry-javascript monorepo to v11.27.0 ([16a5e43](https://github.com/kubosho/blog.kubosho.com/commit/16a5e43c9aac3dceaad5d29693882d8d844bcfb9))
+
 ## [11.19.165](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.164...v11.19.165) (2026-12-19)
 
 ### 🐛 Bug Fixes
