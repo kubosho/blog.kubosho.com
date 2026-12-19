@@ -1,3 +1,13 @@
+## [11.19.165](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.164...v11.19.165) (2026-12-19)
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @rollup/rollup-darwin-arm64 to v4.71.1 ([8fda67c](https://github.com/kubosho/blog.kubosho.com/commit/8fda67cb47c6b39c1bcf1b0863620e7216a8c418))
+
+### 📚 Some changes
+
+* **deps:** update dependency @o2project/design-system to v1.5.144 ([#3404](https://github.com/kubosho/blog.kubosho.com/issues/3404)) ([d74b080](https://github.com/kubosho/blog.kubosho.com/commit/d74b0804061a3ce5cd31add9409ee6dbab2e09d2))
+
 ## [11.19.164](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.163...v11.19.164) (2026-12-17)
 
 ### 📚 Some changes
