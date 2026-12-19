@@ -1,3 +1,9 @@
+## [1.1.16](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.15...admin-v1.1.16) (2026-12-19)
+
+### 📚 Some changes
+
+* **deps:** update dependency @o2project/design-system to v1.5.145 ([#3408](https://github.com/kubosho/blog.kubosho.com/issues/3408)) ([917a249](https://github.com/kubosho/blog.kubosho.com/commit/917a249862d297fc992299f96c92c1809d280687))
+
 ## [1.1.15](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.14...admin-v1.1.15) (2026-12-19)
 
 ### 📚 Some changes
