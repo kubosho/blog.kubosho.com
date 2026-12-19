@@ -73,7 +73,7 @@
     "@vitest/coverage-v8": "5.1.2",
     "fishery": "2.4.0",
     "front-matter": "4.0.2",
-    "jsdom": "31.0.1",
+    "jsdom": "31.3.0",
     "msw": "3.0.11",
     "playwright": "1.66.0",
     "sharp": "0.35.6",
