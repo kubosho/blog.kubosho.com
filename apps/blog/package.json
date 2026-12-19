@@ -33,7 +33,7 @@
     "@o2project/design-system": "1.5.144",
     "@sentry/browser": "11.27.0",
     "@sentry/cloudflare": "11.27.0",
-    "astro": "7.4.14",
+    "astro": "7.5.2",
     "clsx": "2.1.1",
     "dayjs": "1.11.23",
     "drizzle-orm": "0.45.4",
@@ -56,7 +56,7 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@astrojs/cloudflare": "14.4.11",
-    "@astrojs/mdx": "8.1.6",
+    "@astrojs/mdx": "8.2.0",
     "@astrojs/react": "7.1.10",
     "@astrojs/sitemap": "3.7.8",
     "@dotenvx/dotenvx": "2.38.2",
