@@ -1,3 +1,9 @@
+## [1.1.17](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.16...admin-v1.1.17) (2026-12-19)
+
+### 📚 Some changes
+
+* **deps:** update dependency @aws-sdk/middleware-bucket-endpoint to v3.972.70 ([#3412](https://github.com/kubosho/blog.kubosho.com/issues/3412)) ([72dffdd](https://github.com/kubosho/blog.kubosho.com/commit/72dffdd43da44fbd834fc1afad8d06870449b55e))
+
 ## [1.1.16](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.15...admin-v1.1.16) (2026-12-19)
 
 ### 📚 Some changes
