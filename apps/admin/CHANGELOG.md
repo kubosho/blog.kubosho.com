@@ -1,3 +1,10 @@
+## [1.1.14](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.13...admin-v1.1.14) (2026-12-19)
+
+### 📚 Some changes
+
+* **deps:** update aws-sdk-js-v3 monorepo to v3.1191.0 ([f7bcea2](https://github.com/kubosho/blog.kubosho.com/commit/f7bcea271b345831c7665312338cef84d19d860d))
+* **deps:** update dependency @o2project/design-system to v1.5.144 ([#3404](https://github.com/kubosho/blog.kubosho.com/issues/3404)) ([d74b080](https://github.com/kubosho/blog.kubosho.com/commit/d74b0804061a3ce5cd31add9409ee6dbab2e09d2))
+
 ## [1.1.13](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.12...admin-v1.1.13) (2026-12-18)
 
 ### 📚 Some changes
