@@ -1,3 +1,9 @@
+## [1.1.18](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.17...admin-v1.1.18) (2026-12-20)
+
+### 📚 Some changes
+
+* **deps:** update dependency next to v16.5.3 ([#3416](https://github.com/kubosho/blog.kubosho.com/issues/3416)) ([32fd663](https://github.com/kubosho/blog.kubosho.com/commit/32fd663a35bef92eb6fe3e6fde8e026c5bdee033))
+
 ## [1.1.17](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.16...admin-v1.1.17) (2026-12-19)
 
 ### 📚 Some changes
