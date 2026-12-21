@@ -1,3 +1,10 @@
+## [1.1.20](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.19...admin-v1.1.20) (2026-12-21)
+
+### 📚 Some changes
+
+* **deps:** update dependency @o2project/design-system to v1.5.147 ([#3422](https://github.com/kubosho/blog.kubosho.com/issues/3422)) ([f0a9501](https://github.com/kubosho/blog.kubosho.com/commit/f0a95012e371104d901c8700a8969a3368f935b3))
+* **deps:** update dependency @tanstack/react-query to v5.108.8 ([#3423](https://github.com/kubosho/blog.kubosho.com/issues/3423)) ([774d2df](https://github.com/kubosho/blog.kubosho.com/commit/774d2df12baa728c7a48529c576bfcc1da14b79a))
+
 ## [1.1.19](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.18...admin-v1.1.19) (2026-12-21)
 
 ### 📚 Some changes
