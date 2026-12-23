@@ -7,6 +7,7 @@ import { pathList } from '../../../constants/pathList';
 import { OG_IMAGE_PATH } from '../../../constants/siteData';
 import { retrieveTranslation } from '../../../locales/i18n';
 import { createBlogPostingStructuredData } from '../../data/structured_data/blogPostingStructuredData';
+import { addExcerptToEntries } from '../../features/entry/addExcerptToEntries';
 import PublicationMetadata from '../../features/entry/components/PublicationMetadata.astro';
 import ScrollDepthTracker from '../../features/entry/components/ScrollDepthTracker.astro';
 import Share from '../../features/entry/components/Share.astro';
@@ -23,8 +24,9 @@ import Main from '../../layouts/Main.astro';
 
 export async function getStaticPaths() {
   const entries = await getCollection('entries');
+  const modifiedEntries = await addExcerptToEntries(entries);
 
-  return entries.map((entry) => ({
+  return modifiedEntries.map((entry) => ({
     params: { id: entry.id },
     props: { entry },
   }));
