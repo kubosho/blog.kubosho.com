@@ -51,7 +51,8 @@ const structuredData = JSON.stringify(
     publishedDateString,
     revisedDateString,
   }),
-);
+  // Escape "<" so that text such as "</script>" in an entry cannot close the script element.
+).replaceAll('<', String.raw`\u003c`);
 ---
 
 <style>
