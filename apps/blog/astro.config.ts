@@ -4,7 +4,11 @@ import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, passthroughImageService, sessionDrivers } from 'astro/config';
 
+import { ARTICLES_DIR } from './constants/articlesDir';
 import { SITE_URL } from './constants/siteData';
+import { createEntryLastmodMap } from './src/features/sitemap/entryLastmod';
+
+const entryLastmodMap = createEntryLastmodMap(ARTICLES_DIR);
 
 export default defineConfig({
   adapter: cloudflare(),
@@ -15,7 +19,16 @@ export default defineConfig({
   image: {
     service: passthroughImageService(),
   },
-  integrations: [mdx(), react(), sitemap()],
+  integrations: [
+    mdx(),
+    react(),
+    sitemap({
+      serialize(item) {
+        const lastmod = entryLastmodMap.get(item.url);
+        return lastmod == null ? item : { ...item, lastmod };
+      },
+    }),
+  ],
   markdown: {
     syntaxHighlight: {
       type: 'shiki',

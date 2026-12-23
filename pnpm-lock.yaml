@@ -506,6 +506,12 @@ importers:
       escape-html:
         specifier: 1.0.3
         version: 1.0.3
+      front-matter:
+        specifier: 4.0.2
+        version: 4.0.2
+      github-slugger:
+        specifier: 2.0.0
+        version: 2.0.0
       pino:
         specifier: 10.4.0
         version: 10.4.0
@@ -603,9 +609,6 @@ importers:
       fishery:
         specifier: 2.4.0
         version: 2.4.0
-      front-matter:
-        specifier: 4.0.2
-        version: 4.0.2
       jsdom:
         specifier: 31.0.1
         version: 31.0.1
