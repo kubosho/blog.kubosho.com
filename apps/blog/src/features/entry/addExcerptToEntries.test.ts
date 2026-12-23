@@ -27,4 +27,17 @@ describe('addExcerptToEntries', () => {
     // Then
     expect(result[0]?.data.excerpt).toBe(expected);
   });
+
+  test('should skip lines that have no text', async () => {
+    // Arrange
+    const entries = [
+      collectionEntryFactory.build({ body: '<!-- comment -->\n\n本文の1行目です。\n\n本文の2行目です。' }),
+    ];
+
+    // Act
+    const result = await addExcerptToEntries(entries);
+
+    // Assert
+    expect(result[0]?.data.excerpt).toBe('本文の1行目です。');
+  });
 });
