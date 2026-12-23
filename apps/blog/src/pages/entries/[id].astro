@@ -50,6 +50,8 @@ const structuredData = JSON.stringify(
   createBlogPostingStructuredData({
     title: entryTitle,
     content: excerpt ?? '',
+    url,
+    imageUrl: ogImageUrl,
     publishedDateString,
     revisedDateString,
   }),

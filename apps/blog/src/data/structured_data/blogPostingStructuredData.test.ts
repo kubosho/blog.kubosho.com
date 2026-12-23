@@ -12,6 +12,8 @@ describe('createBlogPostingStructuredData', () => {
     const params = {
       title: 'Test Title',
       content: 'Test article body content',
+      url: 'https://example.com/entries/test',
+      imageUrl: 'https://example.com/images/test.webp',
       publishedDateString: '2024-01-15',
       revisedDateString: '2024-02-20',
     };
@@ -32,7 +34,10 @@ describe('createBlogPostingStructuredData', () => {
       },
       dateModified: '2024-02-20',
       datePublished: '2024-01-15',
+      description: 'Test article body content',
       headline: 'Test Title',
+      image: 'https://example.com/images/test.webp',
+      url: 'https://example.com/entries/test',
     });
   });
 });
