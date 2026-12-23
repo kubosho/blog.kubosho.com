@@ -2,8 +2,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { defineCollection } from 'astro:content';
 
-// The articles submodule stores entries under its own articles/ subdirectory, not at its root.
-const ARTICLES_DIR = process.env.ARTICLES_DIR ?? '../../articles/articles';
+import { ARTICLES_DIR } from '../constants/articlesDir';
 
 const entries = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: ARTICLES_DIR }),
