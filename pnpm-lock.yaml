@@ -638,8 +638,8 @@ importers:
         specifier: 4.71.1
         version: 4.71.1
       '@rollup/rollup-linux-x64-gnu':
-        specifier: 4.70.2
-        version: 4.70.2
+        specifier: 5.1.0
+        version: 5.1.0
 
   packages/styles: {}
 
@@ -3898,8 +3898,8 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
-  '@rollup/rollup-linux-x64-gnu@4.70.2':
-    resolution: {integrity: sha512-CSinGpzV571qR8QVGzfWCcI2HTuy6iIA/xyJslHbaG10Cv4nD7aGklxLwJNozEmE6kxe2zPsKp1MC2HTW73meA==}
+  '@rollup/rollup-linux-x64-gnu@5.1.0':
+    resolution: {integrity: sha512-tdpmCy4TwMZNqkl5bJw22/u2sUJmJcrKA8wprdnt3YhTpiOPkKQB+s3oIWbCBB3KI6m9y3xIo5ZcHpAoMe0obQ==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
@@ -14233,7 +14233,7 @@ snapshots:
   '@rollup/rollup-darwin-arm64@4.71.1':
     optional: true
 
-  '@rollup/rollup-linux-x64-gnu@4.70.2':
+  '@rollup/rollup-linux-x64-gnu@5.1.0':
     optional: true
 
   '@rtsao/scc@1.1.0': {}
