@@ -27,6 +27,8 @@ describe('createBlogPostingStructuredData', () => {
       author: {
         '@type': 'Person',
         name: 'Test Author',
+        url: 'https://blog.kubosho.com/about',
+        sameAs: ['https://github.com/kubosho', 'https://x.com/kubosho_'],
       },
       dateModified: '2024-02-20',
       datePublished: '2024-01-15',
