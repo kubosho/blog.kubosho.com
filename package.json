@@ -38,7 +38,7 @@
     "@semantic-release/release-notes-generator": "14.1.1",
     "@types/node": "26.6.12",
     "@typescript-eslint/parser": "8.75.0",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "conventional-changelog-conventionalcommits": "9.3.1",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
