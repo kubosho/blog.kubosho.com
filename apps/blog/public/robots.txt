@@ -6,4 +6,4 @@ Allow: /
 Host: https://blog.kubosho.com
 
 # Sitemaps
-Sitemap: https://blog.kubosho.com/sitemap-index.xml
+Sitemap: https://blog.kubosho.com/sitemap.xml
