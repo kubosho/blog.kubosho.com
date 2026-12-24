@@ -2,3 +2,4 @@
 /entry/:slug/ /entries/:slug 308
 /profile /about 308
 /rss /feed 308
+/sitemap-index.xml /sitemap.xml 308
