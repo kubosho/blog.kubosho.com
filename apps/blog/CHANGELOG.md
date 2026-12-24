@@ -1,3 +1,9 @@
+## [11.19.170](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.169...v11.19.170) (2026-12-24)
+
+### 🐛 Bug Fixes
+
+* 構造化データの < をエスケープする ([1bea9ef](https://github.com/kubosho/blog.kubosho.com/commit/1bea9efa1bccb5498779f6d7938fd9b427220349))
+
 ## [11.19.169](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.168...v11.19.169) (2026-12-23)
 
 ### 📚 Some changes
