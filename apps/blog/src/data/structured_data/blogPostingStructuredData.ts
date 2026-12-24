@@ -1,3 +1,5 @@
+import { pathList } from '../../../constants/pathList';
+import { AUTHOR_SAME_AS_URLS, SITE_URL } from '../../../constants/siteData';
 import { retrieveTranslation } from '../../../locales/i18n';
 
 interface Params {
@@ -15,6 +17,8 @@ export interface BlogPostingStructuredData {
   author: {
     '@type': 'Person';
     name: string;
+    url: string;
+    sameAs: readonly string[];
   };
   dateModified: string;
   datePublished: string;
@@ -31,6 +35,8 @@ export function createBlogPostingStructuredData(params: Params): BlogPostingStru
     author: {
       '@type': 'Person' as const,
       name: retrieveTranslation('website.author'),
+      url: `${SITE_URL}/${pathList.about}`,
+      sameAs: AUTHOR_SAME_AS_URLS,
     },
     dateModified: revisedDateString,
     datePublished: publishedDateString,
