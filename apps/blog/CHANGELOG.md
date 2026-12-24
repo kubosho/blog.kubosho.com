@@ -1,3 +1,17 @@
+## [11.20.0](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.171...v11.20.0) (2026-12-24)
+
+### ✨ Features
+
+* サイトマップの記事に lastmod を入れる ([e99a770](https://github.com/kubosho/blog.kubosho.com/commit/e99a7704c5d2bd86353a6edc70a4ac8b01c44038))
+* 記事の Markdown 版を link 要素で示す ([8509bd9](https://github.com/kubosho/blog.kubosho.com/commit/8509bd9749c99308674784213f0945862670cc23))
+* 記事の一覧を llms.txt で公開する ([d166091](https://github.com/kubosho/blog.kubosho.com/commit/d16609193fad5646df7b951f917e0aa6175c42bf))
+* 記事の構造化データで著者を特定できるようにする ([27dbcc1](https://github.com/kubosho/blog.kubosho.com/commit/27dbcc1c0a902a866fa61c89e735a8f11aa87c55))
+* 記事の構造化データに URL、画像、説明を足す ([e7bafe3](https://github.com/kubosho/blog.kubosho.com/commit/e7bafe3d0231f6c3120a788cc4b48206705eefcc))
+
+### 📚 Some changes
+
+* CollectionEntry と同じになった TinyCollectionEntry をなくす ([092be95](https://github.com/kubosho/blog.kubosho.com/commit/092be959bb100a82f62eab7a4d7f214fa18362d7))
+
 ## [11.19.171](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.170...v11.19.171) (2026-12-24)
 
 ### 🐛 Bug Fixes
