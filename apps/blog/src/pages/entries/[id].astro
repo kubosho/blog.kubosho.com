@@ -202,6 +202,7 @@ const structuredData = serializeJsonForScript(
 
 <Html>
   <Head title={entryTitle} description={excerpt ?? ''} pageType="article" pageUrl={url} ogImageUrl={ogImageUrl}>
+    <link rel="alternate" type="text/markdown" href={markdownUrl} />
     <script type="application/ld+json" is:inline set:html={structuredData} />
   </Head>
   <Body>
