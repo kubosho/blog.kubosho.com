@@ -50,7 +50,7 @@ describe('addExcerptToEntries', () => {
 
   test('should return the same excerpt no matter how many lines without text come first', async () => {
     await fc.assert(
-      fc.asyncProperty(fc.array(lineWithoutText), async (lines) => {
+      fc.property(fc.array(lineWithoutText), async (lines) => {
         // Arrange
         const body = [...lines, '本文の1行目です。', '本文の2行目です。'].join('\n');
         const entries = [collectionEntryFactory.build({ body })];
