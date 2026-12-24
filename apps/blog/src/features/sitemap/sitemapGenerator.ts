@@ -1,11 +1,11 @@
+import type { CollectionEntry } from 'astro:content';
 import escapeHTML from 'escape-html';
 
 import { pathList } from '../../../constants/pathList';
-import type { TinyCollectionEntry } from '../entry/tinyCollectionEntry';
 
 const STATIC_PAGE_PATHS = ['', pathList.about, pathList.entries, pathList.policy];
 
-export function generateSitemap(entries: TinyCollectionEntry[], baseUrl: string): string {
+export function generateSitemap(entries: CollectionEntry<'entries'>[], baseUrl: string): string {
   const createUrlElement = (path: string, lastmod?: Date): string => {
     const loc = `<loc>${escapeHTML(new URL(path, baseUrl).href)}</loc>`;
     return lastmod == null ? `<url>${loc}</url>` : `<url>${loc}<lastmod>${lastmod.toISOString()}</lastmod></url>`;

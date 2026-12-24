@@ -1,8 +1,8 @@
+import type { CollectionEntry } from 'astro:content';
 import stringify from 'remark-stringify';
 import { unified } from 'unified';
 
 import { pathList } from '../../../constants/pathList';
-import type { TinyCollectionEntry } from '../entry/tinyCollectionEntry';
 
 interface WebSiteMetadata {
   title: string;
@@ -20,7 +20,7 @@ function createMarkdownLink(text: string, url: string): string {
     .trimEnd();
 }
 
-export function generateLlmsTxt(entries: TinyCollectionEntry[], metadata: WebSiteMetadata): string {
+export function generateLlmsTxt(entries: CollectionEntry<'entries'>[], metadata: WebSiteMetadata): string {
   const { title, description, baseUrl } = metadata;
 
   const entryLines = entries.map(({ data, id }) => {

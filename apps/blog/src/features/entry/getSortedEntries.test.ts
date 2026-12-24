@@ -1,10 +1,10 @@
+import type { CollectionEntry } from 'astro:content';
 import { describe, expect, test } from 'vitest';
 
 import { collectionEntryFactory } from './__mocks__/collectionEntry.factory';
 import { getSortedEntries } from './getSortedEntries';
-import type { TinyCollectionEntry } from './tinyCollectionEntry';
 
-function getCollectionEntry(publishedAt: Date): TinyCollectionEntry {
+function getCollectionEntry(publishedAt: Date): CollectionEntry<'entries'> {
   const sharedProperty = {
     body: '# Entry 1\n\nThis is the body of entry 1.',
     collection: 'entries',

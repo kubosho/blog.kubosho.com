@@ -1,10 +1,11 @@
 ---
+import type { CollectionEntry } from 'astro:content';
+
 import { pathList } from '../../constants/pathList';
 import { formatIsoString, formatYYMDString } from '../features/entry/date';
-import type { TinyCollectionEntry } from '../features/entry/tinyCollectionEntry';
 
 interface Props {
-  entries: TinyCollectionEntry[];
+  entries: CollectionEntry<'entries'>[];
 }
 
 const { entries } = Astro.props;

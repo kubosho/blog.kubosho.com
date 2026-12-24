@@ -1,10 +1,10 @@
+import type { CollectionEntry } from 'astro:content';
 import escapeHTML from 'escape-html';
 
 import { pathList } from '../../../constants/pathList';
 import { AUTHOR, BASE_LANGUAGE, SITE_HOSTNAME } from '../../../constants/siteData';
 import { formatIsoString, formatYYMMDDString } from '../entry/date';
 import { convertMarkdownToHtml } from '../entry/entryConverter';
-import type { TinyCollectionEntry } from '../entry/tinyCollectionEntry';
 
 interface WebSiteMetadata {
   title: string;
@@ -13,7 +13,7 @@ interface WebSiteMetadata {
   buildTime: string;
 }
 
-async function createXmlString(entries: TinyCollectionEntry[], metadata: WebSiteMetadata): Promise<string> {
+async function createXmlString(entries: CollectionEntry<'entries'>[], metadata: WebSiteMetadata): Promise<string> {
   const metaXmlString = createMetaXmlString(metadata);
   const itemsXmlString = await createItemsXmlString(entries);
 
@@ -40,7 +40,7 @@ function createMetaXmlString(metadata: WebSiteMetadata): string {
 <link rel="self" type="application/atom+xml" href="${baseUrl}/${pathList.feed}"/>`;
 }
 
-async function createItemsXmlString(entries: TinyCollectionEntry[]): Promise<string> {
+async function createItemsXmlString(entries: CollectionEntry<'entries'>[]): Promise<string> {
   const xmlStrings = await Promise.all(
     entries.map(async (entry) => {
       const { body, data, id } = entry;
@@ -65,6 +65,6 @@ async function createItemsXmlString(entries: TinyCollectionEntry[]): Promise<str
   return xmlStrings.join('\n');
 }
 
-export async function generateFeed(entries: TinyCollectionEntry[], metadata: WebSiteMetadata): Promise<string> {
+export async function generateFeed(entries: CollectionEntry<'entries'>[], metadata: WebSiteMetadata): Promise<string> {
   return await createXmlString(entries, metadata);
 }
