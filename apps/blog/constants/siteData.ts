@@ -6,6 +6,7 @@ export const SITE_HOSTNAME = 'blog.kubosho.com' as const;
 export const SITE_URL = `https://${SITE_HOSTNAME}` as const;
 
 export const TWITTER_ACCOUNT_ID = `${AUTHOR}_` as const;
+export const AUTHOR_SAME_AS_URLS = [`https://github.com/${AUTHOR}`, `https://x.com/${TWITTER_ACCOUNT_ID}`] as const;
 export const FACEBOOK_APP_ID = '2453282784920956' as const;
 
 export const ASSETS_URL = 'https://blog-assets.kubosho.com' as const;

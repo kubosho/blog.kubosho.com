@@ -51,6 +51,8 @@ const structuredData = serializeJsonForScript(
   createBlogPostingStructuredData({
     title: entryTitle,
     content: excerpt ?? '',
+    url,
+    imageUrl: ogImageUrl,
     publishedDateString,
     revisedDateString,
   }),
