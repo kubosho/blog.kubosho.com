@@ -1,3 +1,4 @@
+import * as fc from 'fast-check';
 import { describe, expect, test } from 'vitest';
 
 import { collectionEntryFactory } from './__mocks__/collectionEntry.factory';
@@ -14,6 +15,12 @@ function getCollectionEntry(): TinyCollectionEntry {
   });
 }
 
+const htmlComment = fc
+  .string({ unit: 'grapheme' })
+  .filter((text) => !text.includes('-->'))
+  .map((text) => `<!-- ${text} -->`);
+const lineWithoutText = fc.oneof(fc.constantFrom('', '  '), htmlComment);
+
 describe('addExcerptToEntries', () => {
   test('should add excerpt to entries', async () => {
     // Given
@@ -26,5 +33,35 @@ describe('addExcerptToEntries', () => {
 
     // Then
     expect(result[0]?.data.excerpt).toBe(expected);
+  });
+
+  test('should skip lines that have no text', async () => {
+    // Arrange
+    const entries = [
+      collectionEntryFactory.build({ body: '<!-- comment -->\n\n本文の1行目です。\n\n本文の2行目です。' }),
+    ];
+
+    // Act
+    const result = await addExcerptToEntries(entries);
+
+    // Assert
+    expect(result[0]?.data.excerpt).toBe('本文の1行目です。');
+  });
+
+  test('should return the same excerpt no matter how many lines without text come first', async () => {
+    await fc.assert(
+      fc.asyncProperty(fc.array(lineWithoutText), async (lines) => {
+        // Arrange
+        const body = [...lines, '本文の1行目です。', '本文の2行目です。'].join('\n');
+        const entries = [collectionEntryFactory.build({ body })];
+
+        // Act
+        const result = await addExcerptToEntries(entries);
+
+        // Assert
+        expect(result[0]?.data.excerpt).toBe('本文の1行目です。');
+      }),
+      { seed: 1 },
+    );
   });
 });

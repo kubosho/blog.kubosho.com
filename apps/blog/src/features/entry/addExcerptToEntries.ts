@@ -1,13 +1,15 @@
 import { convertMarkdownToPlainText } from './entryConverter';
 import type { TinyCollectionEntry } from './tinyCollectionEntry';
 
-function extractFirstNonEmptyLine(body: string): string {
-  return (
-    body
-      .split('\n')
-      .filter((b) => b !== '')
-      .at(0) ?? ''
-  );
+async function extractFirstNonEmptyText(body: string): Promise<string> {
+  for (const line of body.split('\n')) {
+    const text = (await convertMarkdownToPlainText(line)).trim();
+    if (text !== '') {
+      return text;
+    }
+  }
+
+  return '';
 }
 
 export async function addExcerptToEntries(entries: TinyCollectionEntry[]): Promise<TinyCollectionEntry[]> {
@@ -18,7 +20,7 @@ export async function addExcerptToEntries(entries: TinyCollectionEntry[]): Promi
         return entry;
       }
 
-      const excerpt = (await convertMarkdownToPlainText(extractFirstNonEmptyLine(entry.body ?? ''))).trim();
+      const excerpt = await extractFirstNonEmptyText(entry.body ?? '');
 
       return {
         ...entry,
