@@ -3,9 +3,14 @@ import { z } from 'astro/zod';
 import { defineCollection } from 'astro:content';
 
 import { ARTICLES_DIR } from '../constants/articlesDir';
+import { createEntryId } from './features/entry/createEntryId';
 
 const entries = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: ARTICLES_DIR }),
+  loader: glob({
+    pattern: '**/*.{md,mdx}',
+    base: ARTICLES_DIR,
+    generateId: ({ entry }) => createEntryId(entry),
+  }),
   schema: z.object({
     title: z.string(),
     excerpt: z.string().optional(),
