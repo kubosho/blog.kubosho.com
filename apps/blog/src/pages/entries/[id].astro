@@ -20,6 +20,7 @@ import GlobalHeader from '../../layouts/GlobalHeader.astro';
 import Head from '../../layouts/Head.astro';
 import Html from '../../layouts/Html.astro';
 import Main from '../../layouts/Main.astro';
+import { serializeJsonForScript } from '../../utils/serializeJsonForScript';
 
 export async function getStaticPaths() {
   const entries = await getCollection('entries');
@@ -44,7 +45,7 @@ const revisedDateString = formatIsoString(revisedAt ?? publishedAt);
 
 const isLikeEnabled = isFeatureEnabled('likeFeature');
 
-const structuredData = JSON.stringify(
+const structuredData = serializeJsonForScript(
   createBlogPostingStructuredData({
     title: entryTitle,
     content: excerpt ?? '',
