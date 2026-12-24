@@ -71,6 +71,7 @@
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@vitest/coverage-v8": "5.1.2",
+    "fast-check": "5.0.1",
     "fishery": "2.4.0",
     "front-matter": "4.0.2",
     "jsdom": "31.0.1",
