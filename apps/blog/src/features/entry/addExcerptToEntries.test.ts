@@ -1,11 +1,11 @@
+import type { CollectionEntry } from 'astro:content';
 import * as fc from 'fast-check';
 import { describe, expect, test } from 'vitest';
 
 import { collectionEntryFactory } from './__mocks__/collectionEntry.factory';
 import { addExcerptToEntries } from './addExcerptToEntries';
-import type { TinyCollectionEntry } from './tinyCollectionEntry';
 
-function getCollectionEntry(): TinyCollectionEntry {
+function getCollectionEntry(): CollectionEntry<'entries'> {
   const body = `このブログではGoogle Analyticsを導入しています。Google Analyticsによるアクセス解析をオプトアウトできるように、今までは[nanostores/react](https://github.com/nanostores/react)を使ってオプトアウト機能を実装して、オプトアウトの状態管理をしていました。
 
 しかしオプトアウトの状態を管理するためだけにライブラリを使うのはオーバーエンジニアリングだと考えたのと、ページの初期レンダリング時にUIと状態が合わないことが気になっていました。`;

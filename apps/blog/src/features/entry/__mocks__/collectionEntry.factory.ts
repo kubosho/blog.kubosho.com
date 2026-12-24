@@ -1,8 +1,7 @@
+import type { CollectionEntry } from 'astro:content';
 import { Factory } from 'fishery';
 
-import type { TinyCollectionEntry } from '../tinyCollectionEntry';
-
-export const collectionEntryFactory = Factory.define<TinyCollectionEntry>(({ sequence }) => ({
+export const collectionEntryFactory = Factory.define<CollectionEntry<'entries'>>(({ sequence }) => ({
   body: `# Entry ${sequence}\n\nThis is the body of entry ${sequence}.`,
   collection: 'entries',
   data: {
@@ -10,5 +9,4 @@ export const collectionEntryFactory = Factory.define<TinyCollectionEntry>(({ seq
     title: `Entry ${sequence}`,
   },
   id: 'why-focus-on-improving-accessibility.md',
-  slug: 'why-focus-on-improving-accessibility',
 }));

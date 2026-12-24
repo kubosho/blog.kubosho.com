@@ -1,5 +1,6 @@
+import type { CollectionEntry } from 'astro:content';
+
 import { convertMarkdownToPlainText } from './entryConverter';
-import type { TinyCollectionEntry } from './tinyCollectionEntry';
 
 async function extractFirstNonEmptyText(body: string): Promise<string> {
   for (const line of body.split('\n')) {
@@ -12,7 +13,9 @@ async function extractFirstNonEmptyText(body: string): Promise<string> {
   return '';
 }
 
-export async function addExcerptToEntries(entries: TinyCollectionEntry[]): Promise<TinyCollectionEntry[]> {
+export async function addExcerptToEntries(
+  entries: CollectionEntry<'entries'>[],
+): Promise<CollectionEntry<'entries'>[]> {
   return await Promise.all(
     entries.map(async (entry) => {
       const hasExcerpt = entry.data.excerpt != null;
