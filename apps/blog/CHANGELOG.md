@@ -1,3 +1,10 @@
+## [11.19.171](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.170...v11.19.171) (2026-12-24)
+
+### 🐛 Bug Fixes
+
+* excerpt のない記事のページにも固有の description を出す ([61e33d7](https://github.com/kubosho/blog.kubosho.com/commit/61e33d7ebd24c1738850e0b0625ed3fd7ba41287))
+* テキストのある最初の行から excerpt を作る ([1a4614c](https://github.com/kubosho/blog.kubosho.com/commit/1a4614cd4781472ab218642891cacd0878ca486b))
+
 ## [11.19.170](https://github.com/kubosho/blog.kubosho.com/compare/v11.19.169...v11.19.170) (2026-12-24)
 
 ### 🐛 Bug Fixes
