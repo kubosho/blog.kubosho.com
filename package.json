@@ -37,7 +37,7 @@
     "@semantic-release/github": "13.0.2",
     "@semantic-release/release-notes-generator": "15.0.1",
     "@types/node": "26.6.12",
-    "@typescript-eslint/parser": "8.75.0",
+    "@typescript-eslint/parser": "8.77.0",
     "@typescript/native": "npm:typescript@7.1.2",
     "conventional-changelog-conventionalcommits": "9.3.1",
     "eslint": "10.17.0",
@@ -56,7 +56,7 @@
     "stylelint": "18.2.0",
     "stylelint-config-recommended": "19.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "typescript-eslint": "8.75.0",
+    "typescript-eslint": "8.77.0",
     "vitest": "5.1.2"
   }
 }
