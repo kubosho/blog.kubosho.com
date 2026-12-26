@@ -1,3 +1,9 @@
+## [11.20.5](https://github.com/kubosho/blog.kubosho.com/compare/v11.20.4...v11.20.5) (2026-12-26)
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @rollup/rollup-darwin-arm64 to v5 ([f59b574](https://github.com/kubosho/blog.kubosho.com/commit/f59b5749569eda98bafbb129010784a62443d3d9))
+
 ## [11.20.4](https://github.com/kubosho/blog.kubosho.com/compare/v11.20.3...v11.20.4) (2026-12-26)
 
 ### 🐛 Bug Fixes
