@@ -30,7 +30,7 @@
   "dependencies": {
     "@cloudflare/workers-types": "5.20261207.1",
     "@kubosho-blog/styles": "workspace:*",
-    "@o2project/design-system": "1.5.151",
+    "@o2project/design-system": "1.5.152",
     "@sentry/browser": "11.28.0",
     "@sentry/cloudflare": "11.28.0",
     "astro": "7.4.14",
