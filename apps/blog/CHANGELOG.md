@@ -1,3 +1,9 @@
+## [11.20.3](https://github.com/kubosho/blog.kubosho.com/compare/v11.20.2...v11.20.3) (2026-12-26)
+
+### 📚 Some changes
+
+* **deps:** update dependency @o2project/design-system to v1.5.152 ([#3458](https://github.com/kubosho/blog.kubosho.com/issues/3458)) ([a4c1027](https://github.com/kubosho/blog.kubosho.com/commit/a4c10276b67769f40ac09d3aaf58ad281ffe834a))
+
 ## [11.20.2](https://github.com/kubosho/blog.kubosho.com/compare/v11.20.1...v11.20.2) (2026-12-26)
 
 ### 📚 Some changes
