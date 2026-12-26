@@ -1,3 +1,13 @@
+## [11.20.4](https://github.com/kubosho/blog.kubosho.com/compare/v11.20.3...v11.20.4) (2026-12-26)
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @rollup/rollup-linux-x64-gnu to v5.2.1 ([af4879e](https://github.com/kubosho/blog.kubosho.com/commit/af4879e1aca23fbc6ba12305853116691321a6e6))
+
+### 📚 Some changes
+
+* **deps:** update sentry-javascript monorepo to v11.29.0 ([2b12bf3](https://github.com/kubosho/blog.kubosho.com/commit/2b12bf31a327632dfcef4c586c7b512d0b27ff8d))
+
 ## [11.20.3](https://github.com/kubosho/blog.kubosho.com/compare/v11.20.2...v11.20.3) (2026-12-26)
 
 ### 📚 Some changes

@@ -1,6 +1,6 @@
 {
   "name": "@kubosho/blog-app",
-  "version": "11.20.3",
+  "version": "11.20.4",
   "license": "MIT",
   "private": true,
   "type": "module",
