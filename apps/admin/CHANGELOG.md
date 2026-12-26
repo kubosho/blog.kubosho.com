@@ -1,3 +1,9 @@
+## [1.1.26](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.25...admin-v1.1.26) (2026-12-26)
+
+### 📚 Some changes
+
+* **deps:** update aws-sdk-js-v3 monorepo to v3.1196.0 ([0238855](https://github.com/kubosho/blog.kubosho.com/commit/023885510ce044da5cc159c9daa85e2f9e11b392))
+
 ## [1.1.25](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.24...admin-v1.1.25) (2026-12-26)
 
 ### 📚 Some changes
