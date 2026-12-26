@@ -197,8 +197,8 @@ importers:
         specifier: 6.7.3
         version: 6.7.3(@eslint/js@10.0.1(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2)))(@typescript-eslint/parser@8.75.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.1.2))(eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2)))(eslint-import-resolver-typescript@4.4.6)(eslint-plugin-import@2.32.0)(eslint-plugin-jsx-a11y@6.10.2(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2)))(eslint-plugin-react@7.37.5(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2)))(eslint-plugin-simple-import-sort@14.0.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2)))(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(typescript-eslint@8.75.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.1.2))
       '@markuplint/astro-parser':
-        specifier: 5.9.0
-        version: 5.9.0(supports-color@10.2.2)
+        specifier: 5.11.0
+        version: 5.11.0(supports-color@10.2.2)
       '@semantic-release/changelog':
         specifier: 8.0.0
         version: 8.0.0(@semantic-release/core@1.0.0(supports-color@10.2.2))
@@ -255,7 +255,7 @@ importers:
         version: 11.0.8(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.1.2)
       markuplint:
         specifier: 5.11.0
-        version: 5.11.0(@markuplint/astro-parser@5.9.0(supports-color@10.2.2))(supports-color@10.2.2)
+        version: 5.11.0(@markuplint/astro-parser@5.11.0(supports-color@10.2.2))(supports-color@10.2.2)
       prettier:
         specifier: 3.10.3
         version: 3.10.3
@@ -2880,8 +2880,8 @@ packages:
       typescript-eslint:
         optional: true
 
-  '@markuplint/astro-parser@5.9.0':
-    resolution: {integrity: sha512-4T4Cqkq9ks/X2AkO9SqI6AKaXBGrLB44Gsz8xHUzuZDZR59mETZy0OESmnedSqNmaBFFRHYihUYE2/Pe0Rmj8Q==}
+  '@markuplint/astro-parser@5.11.0':
+    resolution: {integrity: sha512-W0gkOyhKFs6deY3Cb3BJg6EMQmmLZdUYlqDX+L6zCTHr52DrUKB2LzK4QnZM8b1ZTkpBolUBWTLjdV4k73OMow==}
     engines: {node: '>=24'}
 
   '@markuplint/cli-utils@5.3.0':
@@ -2917,10 +2917,6 @@ packages:
     resolution: {integrity: sha512-6zW710H1gfmpDCuxz9+FYGD8SoXPk7Bf3yHPfkXsNxZxxXE9s5nGn2gUrCtKZSdHQJbQpNeRmz/D+WZiZJS0QQ==}
     engines: {node: '>=24'}
 
-  '@markuplint/ml-ast@5.7.0':
-    resolution: {integrity: sha512-Do7qfwUURBICZ6NcD3BDdV5HdMNHt16ZJYy3suarby/Us6K/6MSxLlhmIEAIkzOl4G5Xi5fvSNPx41Z3bavZqA==}
-    engines: {node: '>=24'}
-
   '@markuplint/ml-config@5.11.0':
     resolution: {integrity: sha512-aJ+k5EgAye/Zt4AsX7bLI7yTU0oiO5mB01ZPJ88g9S7rwhjtLa49vHSlfgCSSqtlqVS+n0NKMjPAcXlyNOOXFg==}
     engines: {node: '>=24'}
@@ -2933,16 +2929,8 @@ packages:
     resolution: {integrity: sha512-D0GSItXmdZAfrJOMCV46Gx3kOl8w4rWX4qyCfQ7WC94eK20bRyDCYhy2BD9bU3/T8FFCz6z2NZlDx7VZLKIl8w==}
     engines: {node: '>=24'}
 
-  '@markuplint/ml-spec@5.9.0':
-    resolution: {integrity: sha512-8XLlUDpykMaer3fGPwXR3dwS4+Z1HthUPdxXbMaDQCrVBknSSptx96bKLd/9ebGhLNctKKaqdS8iDTdKXEQAzg==}
-    engines: {node: '>=24'}
-
   '@markuplint/parser-utils@5.11.0':
     resolution: {integrity: sha512-Kzi56cWpqO3MQRCOAXIT2cq7muCmk5H/c//2lh4tyjUqKTejoU70N+VaiSdQOFI8hUgMpEUFSUIJDBjV503X7A==}
-    engines: {node: '>=24'}
-
-  '@markuplint/parser-utils@5.9.0':
-    resolution: {integrity: sha512-1vegLG/AP4/gESF4ZnfFmATvTiT/kSxB2cHZvnD/9i9Q2m5O6dwIcS+aOeeQznBxK4ILD9cO3UFf802XEM7HYQ==}
     engines: {node: '>=24'}
 
   '@markuplint/rules@5.11.0':
@@ -2959,10 +2947,6 @@ packages:
 
   '@markuplint/types@5.11.0':
     resolution: {integrity: sha512-Cl1vO8IO3v8l2zYUTKUvJqKmEMPIzIfQDKyS1fPu8LIGdOMHC59SDCE81ZH1gj2CTiMW2/G1UKO/iWtc/uZb8Q==}
-    engines: {node: '>=24'}
-
-  '@markuplint/types@5.9.0':
-    resolution: {integrity: sha512-3C7JgXt4jfb/nG1HtHnbt0j+hPmTbL3XbpW4S9RU6j3LX3WTFO3x91a2Av3WEbcJckKKxLiiB7OfATQRK90mMg==}
     engines: {node: '>=24'}
 
   '@mdn/browser-compat-data@8.1.14':
@@ -4551,9 +4535,6 @@ packages:
 
   '@types/escape-html@1.0.4':
     resolution: {integrity: sha512-qZ72SFTgUAZ5a7Tj6kf2SHLetiH5S6f8G5frB2SPQ3EyF02kxdyBFf4Tz4banE3xCgGnKgWLt//a6VuYHKYJTg==}
-
-  '@types/esrecurse@4.3.1':
-    resolution: {integrity: sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==}
 
   '@types/estree-jsx@1.0.5':
     resolution: {integrity: sha512-52CcUVNFyfb1A2ALocQw/Dd1BQFNmSdkuC3BkZ6iqhdMfQz7JWOFRuJFloOzjk+6WijU56m9oKXFAXc7o3Towg==}
@@ -6649,10 +6630,6 @@ packages:
   eslint-scope@8.4.0:
     resolution: {integrity: sha512-sNXOfKCn74rt8RICKMvJS7XKV/Xk9kA7DyJr8mJik3S7Cwgy3qlkkmyS2uQB3jiJg6VNdZd/pDBJu0nvG2NlTg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  eslint-scope@9.1.2:
-    resolution: {integrity: sha512-xS90H51cKw0jltxmvmHy2Iai1LIqrfbw57b79w/J7MfvDfkIkFZ+kj6zC3BjtUwh150HsSSdxXZcsuv72miDFQ==}
-    engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
   eslint-scope@9.1.3:
     resolution: {integrity: sha512-2xcpwhZm063GTeitwFjQM9AXfCFCNVJVMbvCmNbFs1H+Q8RTx/VkH3HvfvDmDAvg3xiThSTqZ7XcTMsLsHfitQ==}
@@ -13444,10 +13421,10 @@ snapshots:
       - '@typescript-eslint/parser'
       - eslint-import-resolver-typescript
 
-  '@markuplint/astro-parser@5.9.0(supports-color@10.2.2)':
+  '@markuplint/astro-parser@5.11.0(supports-color@10.2.2)':
     dependencies:
-      '@markuplint/ml-ast': 5.7.0
-      '@markuplint/parser-utils': 5.9.0(supports-color@10.2.2)
+      '@markuplint/ml-ast': 5.10.0
+      '@markuplint/parser-utils': 5.11.0(supports-color@10.2.2)
       astro-eslint-parser: 3.2.0(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
@@ -13502,8 +13479,6 @@ snapshots:
 
   '@markuplint/ml-ast@5.10.0': {}
 
-  '@markuplint/ml-ast@5.7.0': {}
-
   '@markuplint/ml-config@5.11.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/ml-ast': 5.10.0
@@ -13546,34 +13521,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/ml-spec@5.9.0(supports-color@10.2.2)':
-    dependencies:
-      '@markuplint/ml-ast': 5.7.0
-      '@markuplint/shared': 5.9.0
-      '@markuplint/types': 5.9.0(supports-color@10.2.2)
-      is-plain-object: 5.1.0
-      type-fest: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
-
   '@markuplint/parser-utils@5.11.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/ml-ast': 5.10.0
       '@markuplint/ml-spec': 5.11.0(supports-color@10.2.2)
       '@markuplint/shared': 5.9.0
       '@markuplint/types': 5.11.0(supports-color@10.2.2)
-      debug: 4.4.3(supports-color@10.2.2)
-      espree: 11.2.0
-      type-fest: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
-
-  '@markuplint/parser-utils@5.9.0(supports-color@10.2.2)':
-    dependencies:
-      '@markuplint/ml-ast': 5.7.0
-      '@markuplint/ml-spec': 5.9.0(supports-color@10.2.2)
-      '@markuplint/shared': 5.9.0
-      '@markuplint/types': 5.9.0(supports-color@10.2.2)
       debug: 4.4.3(supports-color@10.2.2)
       espree: 11.2.0
       type-fest: 6.0.3
@@ -13616,21 +13569,6 @@ snapshots:
       html-entities: 2.6.0
 
   '@markuplint/types@5.11.0(supports-color@10.2.2)':
-    dependencies:
-      '@markuplint/shared': 5.9.0
-      '@types/css-tree': 3.2.0
-      '@types/debug': 4.1.13
-      bcp-47: 2.1.2
-      css-tree: 3.2.1
-      debug: 4.4.3(supports-color@10.2.2)
-      language-subtag-registry: 0.4.2
-      leven: 4.1.0
-      type-fest: 6.0.3
-      whatwg-mimetype: 5.0.0
-    transitivePeerDependencies:
-      - supports-color
-
-  '@markuplint/types@5.9.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/shared': 5.9.0
       '@types/css-tree': 3.2.0
@@ -15091,8 +15029,6 @@ snapshots:
 
   '@types/escape-html@1.0.4': {}
 
-  '@types/esrecurse@4.3.1': {}
-
   '@types/estree-jsx@1.0.5':
     dependencies:
       '@types/estree': 1.0.10
@@ -16458,7 +16394,7 @@ snapshots:
       '@typescript-eslint/scope-manager': 8.75.0
       '@typescript-eslint/types': 8.75.0
       debug: 4.4.3(supports-color@10.2.2)
-      eslint-scope: 9.1.2
+      eslint-scope: 9.1.3
       eslint-visitor-keys: 5.0.1
       espree: 11.2.0
       semver: 7.8.6
@@ -17825,13 +17761,6 @@ snapshots:
 
   eslint-scope@8.4.0:
     dependencies:
-      esrecurse: 4.3.0
-      estraverse: 5.3.0
-
-  eslint-scope@9.1.2:
-    dependencies:
-      '@types/esrecurse': 4.3.1
-      '@types/estree': 1.0.10
       esrecurse: 4.3.0
       estraverse: 5.3.0
 
@@ -19477,7 +19406,7 @@ snapshots:
 
   marked@15.0.12: {}
 
-  markuplint@5.11.0(@markuplint/astro-parser@5.9.0(supports-color@10.2.2))(supports-color@10.2.2):
+  markuplint@5.11.0(@markuplint/astro-parser@5.11.0(supports-color@10.2.2))(supports-color@10.2.2):
     dependencies:
       '@markuplint/cli-utils': 5.3.0
       '@markuplint/file-resolver': 5.11.0(supports-color@10.2.2)
@@ -19499,7 +19428,7 @@ snapshots:
       strip-ansi: 7.2.0
       type-fest: 6.0.3
     optionalDependencies:
-      '@markuplint/astro-parser': 5.9.0(supports-color@10.2.2)
+      '@markuplint/astro-parser': 5.11.0(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
