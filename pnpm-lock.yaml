@@ -345,8 +345,8 @@ importers:
         specifier: 6.7.5
         version: 6.7.5(@eslint/js@9.39.5)(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.1.2))(eslint-config-prettier@10.2.0(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint-import-resolver-typescript@4.4.6)(eslint-plugin-import@2.32.0)(eslint-plugin-jsx-a11y@6.10.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint-plugin-react@7.37.5(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint-plugin-simple-import-sort@14.0.0(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2)))(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(typescript-eslint@8.77.0(@typescript/typescript6@6.0.2)(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.1.2))
       '@o2project/design-system':
-        specifier: 1.5.153
-        version: 1.5.153
+        specifier: 1.5.154
+        version: 1.5.154
       '@secretlint/secretlint-rule-preset-recommend':
         specifier: 13.1.0
         version: 13.1.0
@@ -483,8 +483,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/styles
       '@o2project/design-system':
-        specifier: 1.5.153
-        version: 1.5.153
+        specifier: 1.5.154
+        version: 1.5.154
       '@sentry/browser':
         specifier: 11.29.0
         version: 11.29.0
@@ -918,10 +918,6 @@ packages:
 
   '@aws-sdk/middleware-bucket-endpoint@3.972.72':
     resolution: {integrity: sha512-4zkziUodMi6C4sAn1c4CSZuwhlxxOXbtaloDHOK+PAnNCN/Z6jpNUJ99UF/6d60FbV3dz0LLRzuo5QbwHyLTTw==}
-    engines: {node: '>=20.0.0'}
-
-  '@aws-sdk/middleware-sdk-s3@3.972.98':
-    resolution: {integrity: sha512-EQoNB4sJF5Wst/fPVLP3yct/p/DjpAi2VuqiNTT++XaXT+B1qRRnmx8xHvqaE7pWNnMe/mOnsVCxBhnBevJlZA==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/middleware-sdk-s3@3.972.99':
@@ -3109,8 +3105,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@o2project/design-system@1.5.153':
-    resolution: {integrity: sha512-e8p03mdde2ZzQXdCFW0fW5LRDHDGoc3yA1aIk0bMc7Y/Zvp90DjYwSSUO24rr3fF+JrpyIHDmglJXqe2IPx44Q==}
+  '@o2project/design-system@1.5.154':
+    resolution: {integrity: sha512-yS3Z3JGheiRs7w5OrUdKvJ6MS1XZ7OqL0q+sQbDhwumHH2fDG4bBwDbllAJgk8LR0+6ShfvAtmQ3IedO3D7pVg==}
 
   '@octokit/auth-token@6.0.0':
     resolution: {integrity: sha512-P4YJBPdPSpWTQ1NU4XYdvHvXJJDxM6YwpS0FZHRgP7YFkdVxsWcpWGy/NVqlAA7PcPCnMacXlRm1y2PFZRWL/w==}
@@ -11294,15 +11290,6 @@ snapshots:
       '@aws-sdk/middleware-sdk-s3': 3.972.99
       tslib: 2.9.1
 
-  '@aws-sdk/middleware-sdk-s3@3.972.98':
-    dependencies:
-      '@aws-sdk/core': 3.982.2
-      '@aws-sdk/signature-v4-multi-region': 3.996.53
-      '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.2
-      '@smithy/types': 4.21.0
-      tslib: 2.9.1
-
   '@aws-sdk/middleware-sdk-s3@3.972.99':
     dependencies:
       '@aws-sdk/core': 3.982.2
@@ -13660,7 +13647,7 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.5.3':
     optional: true
 
-  '@o2project/design-system@1.5.153':
+  '@o2project/design-system@1.5.154':
     dependencies:
       tailwindcss: 4.3.5
 
