@@ -9,17 +9,6 @@ export const localeJa = {
     feed: 'フィード',
     policy: 'ポリシー',
   },
-  optout: {
-    label: 'Googleアナリティクス無効化',
-    actions: {
-      enabled: 'オン',
-      disabled: 'オフ',
-    },
-    status: {
-      enabled: '現在オプトアウトが有効になっています。Googleアナリティクスによるアクセス解析はおこなわれません。',
-      disabled: '現在オプトアウトが無効になっています。Googleアナリティクスによるアクセス解析がおこなわれます。',
-    },
-  },
   components: {
     entryList: {
       notFound: '記事はありません。',
@@ -82,7 +71,6 @@ export const localeJa = {
     headings: {
       affiliate: 'アフィリエイト',
       disclaimer: '免責事項',
-      optout: 'Googleアナリティクスの無効化',
       privacy: 'プライバシー',
     },
     intro: {
@@ -90,15 +78,11 @@ export const localeJa = {
     },
     text: {
       privacy: {
-        1: '当ブログでは内容の改善を目的として、Googleアナリティクスによるアクセス分析をおこなっています。',
-        2: 'Googleアナリティクスは、Cookie(クッキー)を使って匿名のトラフィックデータを収集しています。',
-        3: 'Cookieに含まれるデータは利用者の個人情報を特定しません。利用者はCookieを無効にした状態で当ブログにアクセスできます。',
-        4: '詳しくはGoogleが公開している',
-        5: 'Google のサービスを使用するサイトやアプリから収集した情報の Google による使用のページ',
-        6: 'を参照してください。',
-      },
-      optout: {
-        1: 'Googleアナリティクスによる解析はいつでも無効にできます。無効化したい場合は以下のスイッチをオンにしてください。',
+        1: '当ブログでは内容の改善を目的として、Cloudflare Web Analyticsによるアクセス解析をおこなっています。',
+        2: 'Cloudflare Web Analyticsは、Cookie(クッキー)やローカルストレージを使わずに、ページの閲覧数や表示速度などを集計します。',
+        3: '詳しくはCloudflareが公開している',
+        4: 'Cloudflare Web Analyticsのページ',
+        5: 'を参照してください。',
       },
       affiliate: {
         1: '『{{webSiteTitle}}』は、Amazon.co.jpを宣伝しリンクすることによってサイトが紹介料を獲得できる手段を提供することを目的に設定されたアフィリエイトプログラムである、Amazonアソシエイト・プログラムの参加者です。',
