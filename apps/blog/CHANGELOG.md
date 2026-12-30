@@ -1,3 +1,9 @@
+## [11.21.1](https://github.com/kubosho/blog.kubosho.com/compare/v11.21.0...v11.21.1) (2026-12-30)
+
+### 📚 Some changes
+
+* **deps:** update dependency @cloudflare/workers-types to v5.20261223.1 ([66df843](https://github.com/kubosho/blog.kubosho.com/commit/66df843fa3251b25482db6355ca77afa1e4a8eb8))
+
 ## [11.21.0](https://github.com/kubosho/blog.kubosho.com/compare/v11.20.8...v11.21.0) (2026-12-30)
 
 ### ✨ Features
