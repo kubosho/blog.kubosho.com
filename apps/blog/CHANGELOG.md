@@ -1,3 +1,13 @@
+## [11.21.0](https://github.com/kubosho/blog.kubosho.com/compare/v11.20.8...v11.21.0) (2026-12-30)
+
+### ✨ Features
+
+* replace Google Analytics with Cloudflare Web Analytics ([d0ebec7](https://github.com/kubosho/blog.kubosho.com/commit/d0ebec7ef1fc950478b23f74d9878089003fec96))
+
+### 📚 Some changes
+
+* **deps:** update dependency postgres to v4.4.0 ([36aa551](https://github.com/kubosho/blog.kubosho.com/commit/36aa551abd5bfe2783b2d36b92b3ca2b66993dc4))
+
 ## [11.20.8](https://github.com/kubosho/blog.kubosho.com/compare/v11.20.7...v11.20.8) (2026-12-29)
 
 ### 📚 Some changes
