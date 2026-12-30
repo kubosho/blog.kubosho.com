@@ -8,6 +8,7 @@ import '../styles/twitter-tweet.css';
 
 import { retrieveTranslation } from '../../locales/i18n';
 import BaseMetadata from '../components/BaseMetadata.astro';
+import CloudflareWebAnalytics from '../components/CloudflareWebAnalytics.astro';
 import ExternalResourceLink from '../components/ExternalResourceLink.astro';
 import SentryClient from '../components/SentryClient.astro';
 
@@ -34,4 +35,5 @@ const url = pageUrl === '' || pageUrl == null ? import.meta.env.SITE : pageUrl;
   <slot />
   <SentryClient />
   <ExternalResourceLink />
+  <CloudflareWebAnalytics />
 </head>

@@ -13,24 +13,3 @@ const webSiteTitle = retrieveTranslation('website.title');
 <link rel="shortcut icon" href={`${SITE_URL}/favicon.ico`} />
 <link rel="apple-touch-icon" sizes="180x180" href={`${ASSETS_URL}/apple-touch-icon.png`} />
 <link rel="manifest" href={`${SITE_URL}/site.webmanifest`} />
-
-<script>
-  import { parse } from 'valibot';
-
-  import { initialDatalayer } from '../data/tracking/dataLayer';
-  import { GTM_URL } from '../data/tracking/gtmData';
-  import { optoutResponseSchema } from '../data/tracking/optoutApiValidationSchema';
-
-  const res = await fetch('/api/optout', { method: 'GET' });
-  const body = await res.json();
-  const { enabled } = parse(optoutResponseSchema, body);
-
-  if (!enabled) {
-    const script = document.createElement('script');
-    script.defer = true;
-    script.src = GTM_URL;
-    document.head.appendChild(script);
-
-    initialDatalayer();
-  }
-</script>

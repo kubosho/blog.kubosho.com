@@ -9,7 +9,6 @@ import { retrieveTranslation } from '../../../locales/i18n';
 import { createBlogPostingStructuredData } from '../../data/structured_data/blogPostingStructuredData';
 import { addExcerptToEntries } from '../../features/entry/addExcerptToEntries';
 import PublicationMetadata from '../../features/entry/components/PublicationMetadata.astro';
-import ScrollDepthTracker from '../../features/entry/components/ScrollDepthTracker.astro';
 import Share from '../../features/entry/components/Share.astro';
 import Taxonomy from '../../features/entry/components/Taxonomy.astro';
 import { formatIsoString } from '../../features/entry/date';
@@ -222,18 +221,12 @@ const structuredData = serializeJsonForScript(
         </header>
         <div class="Contents">
           <Content />
-          <ScrollDepthTracker entryId={id} entryTitle={entryTitle} />
         </div>
         <footer>{tags.length > 0 && <Taxonomy tags={tags} />}</footer>
         <aside>
           <div class="Actions">
             {isLikeEnabled && (
-              <LikeButton
-                server:defer
-                entryId={id}
-                entryTitle={entryTitle}
-                likeLabel={retrieveTranslation('entry.action.like')}
-              >
+              <LikeButton server:defer entryId={id} likeLabel={retrieveTranslation('entry.action.like')}>
                 <div slot="fallback" class="LikeButtonFallback">
                   <span class="LikeButtonFallbackButton">👏</span>
                   <span class="LikeButtonFallbackCount" />
@@ -241,7 +234,7 @@ const structuredData = serializeJsonForScript(
               </LikeButton>
             )}
             <div class="Share">
-              <Share entryId={id} title={entryTitle} url={url} />
+              <Share title={entryTitle} url={url} />
             </div>
           </div>
         </aside>

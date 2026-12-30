@@ -1,0 +1,14 @@
+---
+import { CLOUDFLARE_WEB_ANALYTICS_TOKEN } from '../../constants/siteData';
+
+const isProduction = import.meta.env.MODE === 'production';
+---
+
+{isProduction && (
+  <script
+    is:inline
+    type="module"
+    src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon={JSON.stringify({ token: CLOUDFLARE_WEB_ANALYTICS_TOKEN })}
+  />
+)}
