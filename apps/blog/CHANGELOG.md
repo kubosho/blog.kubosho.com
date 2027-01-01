@@ -1,3 +1,9 @@
+## [11.21.3](https://github.com/kubosho/blog.kubosho.com/compare/v11.21.2...v11.21.3) (2027-01-01)
+
+### 📚 Some changes
+
+* **deps:** update dependency astro to v7.5.4 ([#3482](https://github.com/kubosho/blog.kubosho.com/issues/3482)) ([3a29076](https://github.com/kubosho/blog.kubosho.com/commit/3a2907693fd5412313f1f5e3f1f89c53bea75cf1))
+
 ## [11.21.2](https://github.com/kubosho/blog.kubosho.com/compare/v11.21.1...v11.21.2) (2027-01-01)
 
 ### 📚 Some changes
