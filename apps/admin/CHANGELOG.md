@@ -1,3 +1,10 @@
+## [1.1.34](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.33...admin-v1.1.34) (2027-01-01)
+
+### 📚 Some changes
+
+* **deps:** update dependency @aws-sdk/middleware-bucket-endpoint to v3.972.73 ([#3480](https://github.com/kubosho/blog.kubosho.com/issues/3480)) ([42dd9e6](https://github.com/kubosho/blog.kubosho.com/commit/42dd9e6714d63de1dde4a0c71d6de02d45f17dc8))
+* **deps:** update dependency @o2project/design-system to v1.5.156 ([#3481](https://github.com/kubosho/blog.kubosho.com/issues/3481)) ([7e066ba](https://github.com/kubosho/blog.kubosho.com/commit/7e066bab80833cec6f8c8d0742de7c26b7562258))
+
 ## [1.1.33](https://github.com/kubosho/blog.kubosho.com/compare/admin-v1.1.32...admin-v1.1.33) (2026-12-30)
 
 ### 📚 Some changes
